@@ -60,9 +60,11 @@ header.hero .sub{color:#FFF3E6;font-size:1.02rem;max-width:42ch;margin:0 0 8px}
 a.tel{display:inline-block;background:var(--terra);color:#fff;text-decoration:none;border-radius:0;border:2px solid var(--terra);padding:3px 10px;font-size:.85rem;font-weight:700;margin-left:4px;white-space:nowrap}
 a.mail{font-size:.85rem;word-break:break-all}
 .warnbox{background:#FBEADD;border-left:5px solid var(--grenadine);border-radius:0;color:#2A211C;padding:8px 10px;margin:8px 0;font-size:.92rem}
-.strip{margin:0 0 14px}
-.strip img{width:100%;height:118px;object-fit:cover;display:block}
-@media(min-width:901px){section.has-photo{padding-right:max(24px,calc((100% - 1400px)/2 + min(34vw,440px)))}section.has-photo .strip{position:absolute;top:0;right:0;bottom:0;width:min(34vw,440px);margin:0}section.has-photo .strip img{height:100%;min-height:100%}section.has-photo .day{padding-right:calc(max(24px,calc((100vw - 1400px)/2)) + min(34vw,440px))}}
+.day-grid,.food-grid,.extras-grid{display:grid;gap:18px}
+.day-photo,.sec-photo{margin:0}
+.day-photo img,.sec-photo img{width:100%;height:200px;object-fit:cover;display:block}
+.day-photo img{object-position:50% 65%}
+@media(min-width:901px){.day-grid,.food-grid,.extras-grid{grid-template-columns:minmax(0,1fr) 340px;gap:36px;align-items:start}.day-photo img{height:100%;min-height:340px}.food-grid .sec-photo img{height:520px}.extras-grid .sec-photo img{height:100%;min-height:340px}}
 .day{padding:18px max(24px,calc((100vw - 1400px)/2)) 14px;margin:0 calc(-1 * max(24px,calc((100vw - 1400px)/2)));border-top:1px solid var(--ink);color:var(--body)}
 .day[data-day="13"]{background:var(--darlington)}
 .day[data-day="14"]{background:var(--keppel)}
@@ -93,14 +95,14 @@ h4.grp{margin:14px 0 2px;font-family:var(--mono);font-size:11px;font-weight:700;
 footer{background:var(--bg);color:#9AA6B2;padding:18px 0 22px;margin-top:22px;font-size:.86rem}
 footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1px solid rgba(255,255,255,.2);padding:10px 0 2px;background:transparent}footer summary{font-family:var(--mono);font-size:.85rem;color:#EDEFF2}
 @media(min-width:700px){body{font-size:16.5px}}
-@media(max-width:820px){.wrap,section,details,.top,.chips{padding-inline:16px}section.has-photo .strip{margin:0 -16px 14px}section.has-photo .strip img{height:190px}.day{margin-inline:-16px;padding-inline:16px}}
-@media print{@page{margin:12mm}.navwrap,footer,.strip,header.hero .bgimg,header.hero .scrim{display:none}body{background:#fff;font-size:11pt;line-height:1.4}section{padding:8px 10px;margin-top:8px;background:#fff!important;color:var(--ink)!important;border-color:#bbb}section.has-photo{padding-right:10px}section .small,section .muted,.rows .d{color:var(--body)!important}section h2,section h3{color:var(--ink)!important}#signature,#walks{display:none}a.tel{background:none;color:var(--ink);border:1px solid #999}header.hero{background:#fff;color:var(--ink)}header.hero h1,header.hero .sub{color:var(--ink)}header.hero .eyebrow{color:var(--onpaper)}.day{margin:0;padding:8px 10px;background:#fff!important}.day.today{background:none}}
+@media(max-width:820px){.wrap,section,details,.top,.chips{padding-inline:16px}.day{margin-inline:-16px;padding-inline:16px}}
+@media print{@page{margin:12mm}.navwrap,footer,.day-photo,.sec-photo,header.hero .bgimg,header.hero .scrim{display:none}body{background:#fff;font-size:11pt;line-height:1.4}section{padding:8px 10px;margin-top:8px;background:#fff!important;color:var(--ink)!important;border-color:#bbb}section .small,section .muted,.rows .d{color:var(--body)!important}section h2,section h3{color:var(--ink)!important}#signature,#walks{display:none}a.tel{background:none;color:var(--ink);border:1px solid #999}header.hero{background:#fff;color:var(--ink)}header.hero h1,header.hero .sub{color:var(--ink)}header.hero .eyebrow{color:var(--onpaper)}.day{margin:0;padding:8px 10px;background:#fff!important}.day.today{background:none}}
 </style>
 </head>
 <body>
 <div class="navwrap">
   <div class="top"><a href="/" style="color:inherit;text-decoration:none"><b>Prabodh Agarwal</b></a><span class="muted">13–16 Dec</span>
-    <span class="sp"><a href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Maps list</a><a href="kerala-plan.pdf?v=e83a743">PDF</a></span></div>
+    <span class="sp"><a href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Maps list</a><a href="kerala-plan.pdf?v=ccda2bf">PDF</a></span></div>
   <nav class="chips">
     <a class="chip" href="/trips/">Trips</a><a class="chip" href="#days">Days</a><a class="chip" href="#food">Food</a><a class="chip" href="#travel">Cabs</a><a class="chip" href="#pack">Book / pack</a><a class="chip" href="#extras">Extras</a><a class="chip" href="#verify">Checks</a>
   </nav>
@@ -128,9 +130,8 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
 </div></div>
 
 <main class="wrap">
-<section id="days" class="has-photo">
+<section id="days">
   <p class="eyebrow">Itinerary</p><h2>Days</h2>
-  <figure class="strip"><img src="assets/temple.jpg" alt="Padmanabhaswamy Temple gopuram" loading="lazy"></figure>
 
   <div class="day" data-day="13">
     <h3>Day 1 — Arrive <span class="when">Sun 13 Dec</span><span class="todaybadge">TODAY</span></h3>
@@ -145,6 +146,7 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
 
   <div class="day" data-day="14">
     <h3>Day 2 — The city <span class="when">Mon 14 Dec</span><span class="todaybadge">TODAY</span></h3>
+    <div class="day-grid"><div>
     <ul class="stops">
       <li><time>08:00</time><span><b>Padmanabhaswamy</b> — at the gate by 8:00 for 8:30–10:00 darshan. Temple hours 3:30am–12pm, 4:30–7:20pm. Dhoti/mundu; saree. No phones/cameras inside. <b>Carrier, not pram.</b></span></li>
       <li><time>10:15</time><span><b>Puthen Malika (Kuthira Malika)</b> palace at the temple gate — carved horses, ~30 min.</span></li>
@@ -153,7 +155,7 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
       <li><time>13:15</time><span>Lunch by the temple: <b>Gauri Shankar</b> or <b>Venkadesa Bhavan</b> (see Food). Secretariat side later: Sree Arul Jyothi, Padma Cafe.</span></li>
       <li><time>15:00</time><span><b>Kanakakunnu Palace</b> — lawns + durbar hall, ~20 min.</span></li>
       <li><time>16:00</time><span>Back to Kovalam (40 min), resort by 17:00. Dinner at resort 19:00.</span></li>
-    </ul><span class="tag">Carrier · temple + market</span><span class="tag">Pram · palace grounds</span><span class="tag">Temple kit, Day 2</span>
+    </ul><span class="tag">Carrier · temple + market</span><span class="tag">Pram · palace grounds</span><span class="tag">Temple kit, Day 2</span></div><figure class="day-photo"><img src="assets/temple.jpg" alt="Padmanabhaswamy Temple gopuram" loading="lazy"></figure></div>
   </div>
 
 
@@ -181,10 +183,10 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
   </div>
 </section>
 
-<section id="food" class="has-photo">
+<section id="food">
   <p class="eyebrow">Eating · all pure veg / veg-first</p><h2>Food</h2>
   <p class="small" style="margin:0">Off this list, ask what the veg dishes are cooked in.</p>
-  <figure class="strip" style="margin-top:10px"><img src="assets/sadya.jpg" alt="Kerala sadya on a banana leaf" loading="lazy"></figure>
+  <div class="food-grid"><div class="food-copy">
   <h4 class="grp">Near the temple (Day 2 lunch)</h4>
   <ul class="rows">
     <li><b>Gauri Shankar</b> <span class="d">South Nada, East Fort — ada dosa + aviyal, filter coffee. Small/packed, go early. 7:00–14:30, 16:00–20:30.</span></li>
@@ -212,7 +214,7 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
     <li><b>The Café</b> <span class="d">Lower lobby — Club residents only; Premier Sea View does not include it.</span></li>
     <li><b>Sky Bar / Jazz &amp; Blues</b> <span class="d">Until 3am — not a dinner plan with a baby.</span></li>
   </ul>
-  <div class="warnbox"><b>Order:</b> puttu + kadala, appam + veg stew, idiyappam, ghee roast · sadya (avial, thoran, olan, kalan, pachadi, payasam) · pazham pori, parippu vada, unniyappam, Nendran chips · sambharam, karikku (no ice).</div>
+  <div class="warnbox"><b>Order:</b> puttu + kadala, appam + veg stew, idiyappam, ghee roast · sadya (avial, thoran, olan, kalan, pachadi, payasam) · pazham pori, parippu vada, unniyappam, Nendran chips · sambharam, karikku (no ice).</div></div><figure class="sec-photo"><img src="assets/sadya.jpg" alt="Kerala sadya on a banana leaf" loading="lazy"></figure></div>
 </section>
 
 
@@ -274,9 +276,9 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
 </section>
 
 
-<section id="extras" class="has-photo">
+<section id="extras">
   <p class="eyebrow">Only if energy</p><h2>Beaches &amp; extras</h2>
-  <figure class="strip"><img src="assets/sunset-palms.jpg" alt="Palms at sunset over the sea" loading="lazy"></figure>
+  <div class="extras-grid"><div class="extras-copy">
   <ul class="rows" id="beaches">
     <li><b>Samudra</b> <span class="d">Quietest, longer sand, resorts behind it. 18:00 walk.</span></li>
     <li><b>Hawa</b> <span class="d">Middle, less crowded. Good for late lunch.</span></li>
@@ -286,7 +288,7 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
     <li><b>Halcyon Castle bluff</b> <span class="d">Above Samudra — quiet sunset spot away from Lighthouse crowd.</span></li>
     <li><b>06:40 catamaran</b> <span class="d">Lighthouse Beach, 20 min flat sea — pairs with Day 3, 07:00.</span></li>
     <li><b>Spice gardens — honest answer</b> <span class="d">None near Trivandrum (Thekkady/Munnar/Wayanad are 4h+). Buy at Chalai/Connemara on Day 2. Hands-on veg cooking class in Varkala only fits if a Day 3 must moves.</span></li>
-  </ul>
+  </ul></div><figure class="sec-photo"><img src="assets/sunset-palms.jpg" alt="Palms at sunset over the sea" loading="lazy"></figure></div>
 </section>
 
 <section id="verify">
@@ -329,7 +331,7 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
 
 <footer><div class="wrap">
   <h4>Kerala, Slowly — 13–16 Dec 2026</h4>
-  <p style="margin:0"><a href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Google Maps list (22 places)</a> · <a href="kerala-plan.pdf?v=e83a743">Download PDF</a> · <a href="#top">Back to top ↑</a></p>
+  <p style="margin:0"><a href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Google Maps list (22 places)</a> · <a href="kerala-plan.pdf?v=ccda2bf">Download PDF</a> · <a href="#top">Back to top ↑</a></p>
   <details><summary>Sources &amp; credits</summary>
     <p><a href="https://avancertravel.com/family-tour-transport-kerala">Avancer Travel — child seats</a> · <a href="https://www.padmanabhaswamytemple.com/best-time-to-visit/">Temple guide</a> · <a href="https://padmanabhaswamy.in/dress-code">Dress code</a> · <a href="https://www.drikpanchang.com/vrats/ekadashidates.html">Ekadasi dates</a><br>
     <a href="https://en.wikipedia.org/wiki/Aazhimala_Shiva_Temple">Azhimala</a> · <a href="https://www.poovarboating.com/">Poovar jetty</a> · <a href="https://cruoo.com/blog/poovar-boating-first-timers-guide">Poovar guide</a><br>
