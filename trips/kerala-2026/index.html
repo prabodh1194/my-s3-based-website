@@ -9,117 +9,171 @@
 <link rel="canonical" href="https://me.sparksql.dev/trips/kerala-2026/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0C12'/%3E%3Cpath d='M8 42c8-6 14-6 22 0s14 6 26 0' stroke='%23F3701E' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='44' cy='21' r='6' fill='%23E8C86A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@1,9..144,600&family=Inter:wght@400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0A0C12;--paper:#F2E9DC;--paper2:#D9D1CA;--ink:#16181D;--body:#45403A;--dim:#5C554B;--petrol:#023661;--gallery:#0B369A;--plum:#3F3A42;--terra:#C34811;--emberdeep:#DB5227;--fire:#F3701E;--ember:#FF9E6B;--gold:#E8C86A;--onpaper:#8A3A14;--snow:#F5F4ED;--aqua:#A0C9CB;--sage:#87A878;--lilac:#B9B4C8;--creamcard:#E8D8C9;--white-card:#FFFDF8;--darlington:#ACCAB2;--beeswax:#E9A752;--grenadine:#D44720;--cafe:#78614D;--keppel:#6CC2B1;--cinnabar:#EC5D3D;--almond:#E9DACD;--ocean:#00C8D7;--sandbeige:#E6D3B3;--line:rgba(22,24,29,.16);--display:"Anton","Arial Narrow",Impact,sans-serif;--serif:"Fraunces",Georgia,serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;letter-spacing:-.012em}
-a{color:var(--onpaper)}
-p{margin:0 0 8px}.wrap{width:100%;margin:0 auto;padding-inline:max(24px,calc((100% - 1400px)/2))}main.wrap{padding-inline:0}
-h1,h2,h3,h4{font-family:var(--display);font-weight:400;line-height:1.04;letter-spacing:.008em;text-transform:uppercase;margin:0 0 6px;color:var(--ink)}
-h1 em,h2 em,h3 em{font-family:var(--serif);font-style:italic;font-weight:600;text-transform:none;letter-spacing:-.01em;color:var(--terra)}
-h1{font-size:clamp(2.4rem,9vw,3.6rem)}h2{font-family:var(--serif);font-weight:600;font-size:clamp(30px,3.6vw,50px);letter-spacing:-.01em;text-transform:none;margin-bottom:12px}h3{font-size:1.05rem;letter-spacing:.01em}h4{font-size:1rem}
-section{position:relative;padding:26px max(24px,calc((100% - 1400px)/2)) 18px;margin-top:0;border-top:2px solid var(--ink);border-radius:0;scroll-margin-top:84px}
-#days{background:var(--paper)}
-#food{background:var(--darlington)}
-#travel{background:var(--keppel);color:var(--ink)}
-#pack{background:var(--beeswax)}
-#extras{background:var(--sandbeige)}
-#verify{background:var(--cafe);color:#FFFFFF}
-.small{color:var(--body)}.muted{color:var(--dim);font-size:.85rem}
-.eyebrow{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 4px}
-#days .eyebrow{color:var(--onpaper)}
-#verify .eyebrow{color:var(--snow)}
-#verify h2,#verify h3{color:#FFFFFF}
-#verify .small,#verify .muted,#verify .rows .d{color:#F2E9DC}
-#verify a{color:#FFFFFF}
-#verify .rows li{border-bottom-color:rgba(242,233,220,.35)}
-#travel a{color:var(--ink)}
-.navwrap{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:2px solid var(--ink)}
-.top{display:flex;align-items:center;gap:10px;padding:9px max(24px,calc((100% - 1400px)/2)) 4px;color:var(--ink)}
-.top b{font-family:var(--display);font-size:1.05rem;font-weight:400;text-transform:uppercase;letter-spacing:.05em}.top .sp{margin-left:auto;display:flex;gap:8px}
-.top a,.chip{border:1.5px solid var(--ink);border-radius:0;padding:6px 10px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);background:var(--white-card)}.top a{white-space:nowrap}
-.chips{display:flex;gap:6px;overflow-x:auto;padding:6px max(24px,calc((100% - 1400px)/2)) 9px;scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}.chip{white-space:nowrap}
-header.hero{position:relative;overflow:hidden;background:var(--bg);color:var(--snow)}
-header.hero .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
-header.hero .scrim{position:absolute;inset:0;background:rgba(10,12,18,.55)}
-header.hero .hero-in{position:relative;padding-top:64px;padding-bottom:22px}
-header.hero .eyebrow{color:#FFB25E}
-header.hero h1{color:#FFF3E6;max-width:12ch}
-header.hero h1 em{color:var(--ember);white-space:nowrap}
-header.hero .sub{color:#FFF3E6;font-size:1.02rem;max-width:42ch;margin:0 0 8px}
-.hero .pill{border:1.5px solid #FFF3E6;color:#FFF3E6;background:rgba(10,12,18,.4);font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:0}
-.hero .pill.warn{background:var(--fire);border-color:var(--fire);color:var(--ink)}
-.glance{background:var(--white-card);border:1px solid var(--line);border-top:4px solid var(--grenadine);border-radius:0;padding:10px 14px 4px;margin-top:14px}
-.pills{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
-.pill{border:1px solid var(--line);background:#fff7;border-radius:0;padding:3px 9px;font-size:.8rem}
-.pill.warn{border-color:var(--terra);color:var(--onpaper);font-weight:700;background:#FBEADD}
-.rows{list-style:none;margin:6px 0 0;padding:0}.rows li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:.95rem}
-.rows li:last-child{border-bottom:0}.rows b{font-weight:650}.rows .d{color:var(--body)}
-a.tel{display:inline-block;background:var(--terra);color:#fff;text-decoration:none;border-radius:0;border:2px solid var(--terra);padding:3px 10px;font-size:.85rem;font-weight:700;margin-left:4px;white-space:nowrap}
-a.mail{font-size:.85rem;word-break:break-all}
-.warnbox{background:#FBEADD;border-left:5px solid var(--grenadine);border-radius:0;color:#2A211C;padding:8px 10px;margin:8px 0;font-size:.92rem}
-.day-grid,.food-grid,.extras-grid{display:grid;gap:18px}
-.day-photo,.sec-photo{margin:0}
-.day-photo img,.sec-photo img{width:100%;height:200px;object-fit:cover;display:block}
-.day-photo img{object-position:50% 65%}
-@media(min-width:901px){.day-grid,.food-grid,.extras-grid{grid-template-columns:minmax(0,1fr) 340px;gap:36px;align-items:start}.day-photo img{height:100%;min-height:340px}.food-grid .sec-photo img{height:520px}.extras-grid .sec-photo img{height:100%;min-height:340px}}
-.day{padding:18px max(24px,calc((100vw - 1400px)/2)) 14px;margin:0 calc(-1 * max(24px,calc((100vw - 1400px)/2)));border-top:1px solid var(--ink);color:var(--body)}
-.day[data-day="13"]{background:var(--darlington)}
-.day[data-day="14"]{background:var(--keppel)}
-.day[data-day="15"]{background:var(--beeswax)}
-.day[data-day="16"]{background:var(--gold)}
-.day b{color:var(--ink)}
-.day h3{margin-bottom:2px}.day h3 .when{font-family:var(--mono);font-size:.72rem;color:var(--ink);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-.stops{list-style:none;margin:6px 0 4px;padding:0}.stops li{display:grid;grid-template-columns:50px 1fr;gap:8px;padding:5px 0;border-bottom:1px dotted rgba(18,33,28,.09);font-size:.95rem}
-.stops li:last-child{border-bottom:0}.stops time{font-family:var(--mono);color:var(--ink);font-weight:700;font-size:.8rem;font-variant-numeric:tabular-nums;padding-top:3px}
-.tag{display:inline-block;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1.5px solid var(--ink);color:var(--ink);border-radius:0;padding:2px 8px;margin:4px 4px 0 0;background:rgba(255,253,248,.6)}
-.day.today{background:var(--fire);color:var(--ink);border-radius:0}
-.day.today h3,.day.today .when,.day.today .stops time{color:var(--ink)}
-.day.today .tag{background:var(--white-card)}
-.todaybadge{display:none;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--paper);background:var(--ink);border-radius:0;padding:2px 8px;vertical-align:middle;margin-left:6px}
+:root{--ink:#142024;--body:#2B3A40;--dim:#5C554B;--paper:#F2E9DC;--coral:#FF6F61;--line:rgba(18,32,38,.16);--serif:"Fraunces",Georgia,serif;--sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+body{margin:0;overflow-x:clip;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.62;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+p{margin:0 0 10px}
+.wrap{width:100%;margin:0 auto;padding-inline:max(24px,calc((100% - 1400px)/2))}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0 0 10px;color:var(--ink)}
+h1 em,h2 em,h3 em{font-style:italic;font-weight:400}
+h2{font-size:clamp(30px,3.6vw,50px)}
+h4{font-family:var(--sans);font-size:1rem;margin:0 0 6px}
+.eyebrow{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 8px}
+.small{color:inherit;opacity:.82;font-size:.95rem}
+.muted{font-size:.85rem;opacity:.78}
+[id]{scroll-margin-top:76px}
+/* ---------- floating frosted nav ---------- */
+.topnav{position:fixed;top:0;left:0;right:0;height:58px;z-index:50;display:flex;align-items:center;gap:18px;padding:0 max(24px,calc((100% - 1400px)/2));background:rgba(12,28,34,.44);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.18);color:#FFFDF9}
+.nav-left{display:flex;align-items:center;gap:14px;flex:none}
+.nav-back{color:#FFFDF9;text-decoration:none;font-weight:600;font-size:.92rem;white-space:nowrap}
+.nav-word{color:rgba(255,253,249,.82);text-decoration:none;font-family:var(--serif);font-weight:600;font-size:1.02rem;white-space:nowrap}
+.nav-links{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;margin:0 auto;flex:1 1 auto;min-width:0}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{color:rgba(255,253,249,.92);text-decoration:none;font-size:.88rem;font-weight:500;white-space:nowrap}
+.nav-links a:hover{color:#fff}
+.nav-right{display:flex;gap:8px;flex:none;margin-left:auto}
+.nav-links+.nav-right{margin-left:0}
+.nav-pill{border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.16);color:#FFFDF9;border-radius:999px;padding:6px 14px;font-size:.82rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.nav-pill:hover{background:rgba(255,255,255,.26)}
+@media(max-width:820px){.topnav{padding:0 16px;gap:10px}.nav-links{gap:14px}}
+@media(max-width:520px){.nav-word{display:none}.nav-pill{padding:5px 10px}}
+/* ---------- chapters ---------- */
+.chapter{position:relative}
+.chapter-bg{position:sticky;top:0;height:100vh;height:100svh;width:100%;overflow:hidden;z-index:0}
+.chapter-bg img{width:100%;height:100%;object-fit:cover;display:block}
+.chapter-body{position:relative;z-index:1;margin-top:-100vh;margin-top:-100svh;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:clamp(96px,11vh,136px) clamp(16px,5vw,56px)}
+.chapter-head{width:100%;max-width:960px;margin:0 auto 22px;color:#FFFDF9;text-shadow:0 2px 24px rgba(10,24,30,.5)}
+.chapter-head .eyebrow{color:#FFFDF9}
+.chapter-head h2{color:#FFFDF9}
+.chapter-head .small{color:#FFFDF9;opacity:1}
+.days-intro{background:var(--paper);padding:26px max(24px,calc((100% - 1400px)/2)) 18px}
+.days-intro .eyebrow{color:#8A3A14}
+/* ---------- hero ---------- */
+.hero .chapter-body{justify-content:flex-start}
+.hero .hood{position:relative;width:100%;max-width:960px;margin:0 auto;padding:18px 4px 8px;color:#FFFDF9}
+.hero .hood::before{content:"";position:absolute;inset:-40px -60px;background:radial-gradient(ellipse at 42% 38%,rgba(10,24,30,.48),rgba(10,24,30,.18) 55%,rgba(10,24,30,0) 78%);z-index:-1}
+.hero .eyebrow{color:#FFE7DF}
+.hero h1{color:#FFFDF9;font-size:clamp(52px,7.5vw,98px);line-height:.98;text-shadow:0 2px 30px rgba(10,24,30,.4);margin-bottom:12px}
+.hero h1 em{color:#FFE7DF}
+.hero .sub{color:#FFFDF9;font-size:clamp(1rem,2.2vw,1.25rem);font-weight:500;text-shadow:0 1px 18px rgba(10,24,30,.55);max-width:46ch;margin-bottom:16px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#FFFDF9;border-radius:999px;padding:6px 14px;font-size:.8rem;font-weight:600}
+.pill.warn{background:rgba(255,176,66,.88);border-color:rgba(255,176,66,.9);color:#142024}
+/* ---------- glass cards ---------- */
+.glass{width:100%;max-width:960px;margin:0 auto;border-radius:14px;padding:clamp(24px,3.5vw,44px);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);box-shadow:0 24px 60px rgba(10,24,30,.24)}
+.glass-almond{background:rgba(233,218,205,.88);color:#142024;border:1px solid rgba(18,32,38,.14)}
+.glass-almond .muted,.glass-almond .d{color:#55483C}
+.glass-palm{background:rgba(24,102,74,.85);color:#FFFDF9;border:1px solid rgba(255,255,255,.28)}
+.glass-palm .muted,.glass-palm .d{color:#D9F2E6}
+.glass-ocean{background:rgba(8,114,128,.86);color:#FFFDF9;border:1px solid rgba(255,255,255,.28)}
+.glass-ocean .muted,.glass-ocean .d{color:#D5F4F7}
+.glass-coral{background:rgba(196,66,38,.86);color:#FFFDF9;border:1px solid rgba(255,255,255,.28)}
+.glass-coral .muted,.glass-coral .d{color:#FFFFFF}
+.glass-sand{background:rgba(232,211,179,.89);color:#142024;border:1px solid rgba(18,32,38,.14)}
+.glass-sand .muted,.glass-sand .d{color:#3E332A}
+.glass-cafe{background:rgba(86,56,43,.87);color:#FFFDF9;border:1px solid rgba(255,255,255,.28)}
+.glass-cafe .muted,.glass-cafe .d{color:#E8D9CE}
+.glass-beeswax{background:rgba(233,167,82,.90);color:#142024;border:1px solid rgba(18,32,38,.14)}
+.glass-beeswax .muted,.glass-beeswax .d{color:#5A4020}
+.glass-keppel{background:rgba(108,194,177,.89);color:#102224;border:1px solid rgba(18,32,38,.14)}
+.glass-keppel .muted,.glass-keppel .d{color:#17403E}
+.glass-darlington{background:rgba(172,202,178,.89);color:#12221C;border:1px solid rgba(18,32,38,.14)}
+.glass-darlington .muted,.glass-darlington .d{color:#2E4A3C}
+.glass-dimgray{background:rgba(74,67,61,.88);color:#FFFDF9;border:1px solid rgba(255,255,255,.28)}
+.glass-dimgray .muted,.glass-dimgray .d{color:#D8D2C8}
+.chapter-body .glass+.glass{margin-top:22px}
+.glance{margin-top:26px}
+.card-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.card-title{font-size:clamp(26px,3vw,38px);color:inherit;margin:0}
+.card-idx{font-family:var(--mono);font-size:20px;font-weight:600;flex:none}
+.todaybadge{display:none;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.08em;color:#142024;background:var(--coral);border-radius:999px;padding:3px 9px;vertical-align:middle;margin-left:8px}
 .day.today .todaybadge{display:inline-block}
-details{border-top:2px solid var(--ink);border-radius:0;padding:20px max(24px,calc((100% - 1400px)/2)) 10px;margin-top:0;scroll-margin-top:84px}
-#signature{background:var(--paper2)}
-#walks{background:var(--white-card)}
-details>summary{cursor:pointer;font-family:var(--serif);font-weight:600;font-size:clamp(26px,3.6vw,44px);letter-spacing:-.01em;padding:4px 0;min-height:44px;color:var(--ink)}
-details .rows li{font-size:.92rem}
-.check{margin-top:6px}.check label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid rgba(18,33,28,.07);cursor:pointer;font-size:.95rem}
-.check input{appearance:none;width:21px;height:21px;flex:none;margin:1px 0 0;border:1.5px solid rgba(18,33,28,.4);border-radius:0;position:relative;cursor:pointer;background:#fff}
-.check input:checked{background:var(--ink);border-color:var(--ink)}
-.check input:checked:after{content:"";position:absolute;left:7px;top:3px;width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
-.check input:checked+span{color:var(--faint);text-decoration:line-through}
-.progress{height:5px;background:rgba(22,24,29,.18);border-radius:0;overflow:hidden;margin:8px 0 4px}.progress i{display:block;height:100%;width:0;background:var(--grenadine)}
-h4.grp{margin:14px 0 2px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
-footer{background:var(--bg);color:#9AA6B2;padding:18px 0 22px;margin-top:22px;font-size:.86rem}
-footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1px solid rgba(255,255,255,.2);padding:10px 0 2px;background:transparent}footer summary{font-family:var(--mono);font-size:.85rem;color:#EDEFF2}
-@media(min-width:700px){body{font-size:16.5px}}
-@media(max-width:820px){.wrap,section,details,.top,.chips{padding-inline:16px}.day{margin-inline:-16px;padding-inline:16px}}
-@media print{@page{margin:12mm}.navwrap,footer,.day-photo,.sec-photo,header.hero .bgimg,header.hero .scrim{display:none}body{background:#fff;font-size:11pt;line-height:1.4}section{padding:8px 10px;margin-top:8px;background:#fff!important;color:var(--ink)!important;border-color:#bbb}section .small,section .muted,.rows .d{color:var(--body)!important}section h2,section h3{color:var(--ink)!important}#signature,#walks{display:none}a.tel{background:none;color:var(--ink);border:1px solid #999}header.hero{background:#fff;color:var(--ink)}header.hero h1,header.hero .sub{color:var(--ink)}header.hero .eyebrow{color:var(--onpaper)}.day{margin:0;padding:8px 10px;background:#fff!important}.day.today{background:none}}
+.day.today .glass{box-shadow:0 0 0 3px rgba(255,111,97,.85),0 24px 60px rgba(10,24,30,.24)}
+.card-rule{height:1px;background:currentColor;opacity:.24;border:0;margin:14px 0}
+.card-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0 4px}
+.card-meta>div span{display:block;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.78;margin-bottom:3px}
+.card-meta>div b{font-size:.98rem;font-weight:600}
+@media(max-width:560px){.card-meta{grid-template-columns:1fr 1fr}}
+.warnbox{border-left:3px solid var(--coral);background:rgba(255,255,255,.18);border-radius:10px;padding:10px 14px;margin-top:16px;font-size:.92rem}
+a.tel{display:inline-block;background:var(--coral);color:#142024;text-decoration:none;border-radius:999px;padding:4px 13px;font-size:.85rem;font-weight:700;margin-left:4px;white-space:nowrap}
+a.mail{word-break:break-all}
+/* ---------- rows inside glass ---------- */
+.rows{list-style:none;margin:6px 0 0;padding:0}
+.rows li{padding:12px 0;border-bottom:1px solid rgba(127,127,127,.38);font-size:.95rem}
+.rows li:last-child{border-bottom:0}
+.rows b{font-weight:700}
+.stops{list-style:none;margin:8px 0 4px;padding:0}
+.stops li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid rgba(127,127,127,.38);font-size:.97rem}
+.stops li:last-child{border-bottom:0}
+.stops time{font-family:var(--mono);font-weight:600;font-size:.82rem;padding-top:3px;color:inherit}
+.tag{display:inline-block;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:3px 10px;margin:10px 4px 0 0;background:rgba(255,255,255,.14)}
+h4.grp{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:22px 0 4px;color:inherit}
+/* ---------- deck ---------- */
+.deck2{display:grid;gap:22px;width:100%;max-width:960px;margin:0 auto}
+.deck2 .glass{margin:0;max-width:none}
+@media(min-width:1100px){.deck2{grid-template-columns:1fr 1fr;max-width:1200px}.deck2 .glass{margin:0}}
+/* ---------- checklist ---------- */
+.check{margin-top:8px}
+.check label{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid rgba(127,127,127,.38);cursor:pointer;font-size:.95rem}
+.check input{appearance:none;width:21px;height:21px;flex:none;margin:2px 0 0;border:1.5px solid currentColor;border-radius:6px;position:relative;cursor:pointer;background:rgba(255,255,255,.22)}
+.check input:checked{background:var(--coral);border-color:var(--coral)}
+.check input:checked:after{content:"";position:absolute;left:7px;top:3px;width:5px;height:10px;border:solid #142024;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.check input:checked+span{opacity:.62;text-decoration:line-through}
+.progress{height:5px;background:rgba(127,127,127,.35);border-radius:99px;overflow:hidden;margin:12px 0 6px}
+.progress i{display:block;height:100%;width:0;background:var(--coral)}
+/* ---------- details on glass ---------- */
+details.glass-light{background:rgba(255,253,249,.88);color:#142024;border:1px solid rgba(18,32,38,.14);border-radius:14px;padding:20px clamp(24px,3.5vw,44px);margin:22px auto 0;width:100%;max-width:960px;backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);box-shadow:0 24px 60px rgba(10,24,30,.24)}
+details.glass-light>summary{cursor:pointer;font-family:var(--serif);font-weight:600;font-size:clamp(22px,3vw,32px);padding:4px 0;min-height:40px}
+/* ---------- footer ---------- */
+footer{background:rgba(10,24,30,.86);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);color:#CFE3E6;padding:22px max(24px,calc((100% - 1400px)/2)) 26px;font-size:.88rem;border-top:1px solid rgba(255,255,255,.18)}
+footer h4{font-family:var(--serif);font-weight:600;font-size:1.15rem;color:#FFFDF9}
+footer a{color:#FFD9C9}
+footer details{border-top:1px solid rgba(255,255,255,.2);padding-top:12px;margin-top:14px}
+footer summary{cursor:pointer;font-weight:600;color:#FFFDF9}
+footer .muted{color:#9FB8BC}
+@media(max-width:820px){.wrap,footer{padding-inline:16px}.days-intro{padding-inline:16px}}
+@media(max-width:820px){.hero .hood::before{inset:-24px -8px}}
+@media print{
+@page{margin:12mm}
+.topnav,.chapter-bg,.hero .hood::before,footer{display:none!important}
+body{background:#fff;font-size:11pt;line-height:1.45}
+.chapter{position:static}
+.chapter-body{position:static;margin:0;min-height:0;display:block;padding:10px 4px}
+.chapter-head h2,.chapter-head .eyebrow,.chapter-head .small,.hero h1,.hero .sub,.hero .eyebrow{color:var(--ink);text-shadow:none}
+.days-intro{padding:8px 4px}
+.glass,.glass-light{background:#fff!important;color:var(--ink)!important;border:1px solid #bbb;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;max-width:none}
+.glass *,details.glass-light *{color:var(--ink)!important}
+a.tel{background:none;border:1px solid #999}
+#signature,#walks{display:none}
+.day.today .glass{box-shadow:none}
+}
+
 </style>
 </head>
 <body>
-<div class="navwrap">
-  <div class="top"><a href="/" style="color:inherit;text-decoration:none"><b>Prabodh Agarwal</b></a><span class="muted">13–16 Dec</span>
-    <span class="sp"><a href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Maps list</a><a href="kerala-plan.pdf?v=ccda2bf">PDF</a></span></div>
-  <nav class="chips">
-    <a class="chip" href="/trips/">Trips</a><a class="chip" href="#days">Days</a><a class="chip" href="#food">Food</a><a class="chip" href="#travel">Cabs</a><a class="chip" href="#pack">Book / pack</a><a class="chip" href="#extras">Extras</a><a class="chip" href="#verify">Checks</a>
-  </nav>
-</div>
+<nav class="topnav">
+  <div class="nav-left"><a class="nav-back" href="/trips/">← Trips</a><a class="nav-word" href="/">Prabodh Agarwal</a></div>
+  <div class="nav-links"><a href="#days">Days</a><a href="#food">Food</a><a href="#travel">Travel</a><a href="#pack">Pack</a><a href="#extras">Extras</a><a href="#verify">Checks</a></div>
+  <div class="nav-right"><a class="nav-pill" href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Maps</a><a class="nav-pill" href="kerala-plan.pdf?v=651a32b">PDF</a></div>
+</nav>
 
 
-<header class="hero" id="top">
-  <img class="bgimg" src="assets/hero.jpg" alt="Kovalam beach crescent with the lighthouse" fetchpriority="high">
-  <div class="scrim"></div>
-  <div class="hero-in wrap">
-  <p class="eyebrow">Kovalam · 13–16 Dec 2026</p>
-  <h1>Three days by the <em>Arabian Sea</em></h1>
-  <p class="sub">2 adults + a 5-month-old · pure vegetarian · her birthday, Wed 16th morning.</p>
+<header class="chapter hero" id="top">
+  <div class="chapter-bg"><img src="assets/hero.jpg" alt="Kovalam beach crescent with the lighthouse" fetchpriority="high" style="object-position:50% 32%"></div>
+  <div class="chapter-body">
+  <div class="hood">
+  <p class="eyebrow">Kovalam · Kerala · 13–16 Dec 2026</p>
+  <h1>Kerala, <em>Slowly</em></h1>
+  <p class="sub">2 adults · a five-month-old · pure vegetarian · her birthday on Wed 16th morning.</p>
   <div class="pills"><span class="pill warn">Car not booked yet</span><span class="pill">Flights + hotel booked</span><span class="pill">40 min TRV → Kovalam</span></div>
   </div>
-</header>
-<div class="wrap"><div class="glance">
+  <div class="glass glass-almond glance">
+  <div class="card-head"><h2 class="card-title">At a glance</h2></div>
+  <div class="card-meta"><div><span>Outbound</span><b>IX-1490 · 10:50 → 12:20</b></div><div><span>Return</span><b>6E-6147 · 17:30 → 18:50</b></div><div><span>The Leela Kovalam</span><b>3 nights <a class="tel" href="tel:+914713051234">Call</a></b></div></div>
+  <hr class="card-rule">
   <ul class="rows">
     <li><b>Out Sun 13:</b> Air India Express IX-1490, BLR 10:50 → TRV 12:20. Seats 10A/10B, meals pre-ordered.</li>
     <li><b>Back Wed 16:</b> IndiGo 6E-6147, TRV 17:30 → BLR 18:50. Seats 13E/13F, meals pre-ordered.</li>
@@ -127,14 +181,21 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
     <li><b>Maps:</b> <a href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Kerala Slowly — 22 places</a> <span class="d">(all hotels, temples, food and beaches below)</span></li>
   </ul>
   <div class="warnbox"><b>Call the hotel before you fly:</b> keep us in one room all 3 nights · confirm the 2nd reservation is intended · crib · birthday on the 16th · is breakfast included? · baby khichdi / pure-veg diet on booking.</div>
-</div></div>
+  </div>
+  </div>
+</header>
 
-<main class="wrap">
-<section id="days">
+<main>
+<section id="days" class="days-intro">
   <p class="eyebrow">Itinerary</p><h2>Days</h2>
+</section>
 
-  <div class="day" data-day="13">
-    <h3>Day 1 — Arrive <span class="when">Sun 13 Dec</span><span class="todaybadge">TODAY</span></h3>
+  <article class="day chapter" data-day="13">
+    <div class="chapter-bg"><img src="assets/poovar.jpg" alt="Boat in the Poovar backwaters" loading="lazy"></div>
+    <div class="chapter-body"><div class="glass glass-palm">
+    <div class="card-head"><h3 class="card-title">Arrive &amp; Poovar</h3><span class="card-idx">01<span class="todaybadge">TODAY</span></span></div>
+    <div class="card-meta"><div><span>Date</span><b>Sun 13 Dec</b></div><div><span>Focus</span><b>Land + backwaters</b></div><div><span>Pace</span><b>Slow</b></div></div>
+    <hr class="card-rule">
     <ul class="stops">
       <li><time>10:50</time><span>IX-1490, BLR → TRV. Land 12:20, driver at arrivals, 40 min to Kovalam.</span></li>
       <li><time>14:00</time><span>Check in (crib). Tell reception her birthday is on the 16th.</span></li>
@@ -142,11 +203,15 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
       <li><time>return</time><span><b>Optional, energy permitting:</b> Maheswaram Shiva temple, Chenkal (~17 min from jetty, 15 km from Kovalam) — 111 ft Shivling, world's tallest. Outside viewing is the baby-friendly version; phones/bags barred inside. Hours 4:30am–12pm, 4:30–8pm.</span></li>
       <li><time>17:45</time><span>Back at resort. Dinner at the resort 18:30.</span></li>
     </ul><span class="tag">Pram · resort</span><span class="tag">Boat kit, Day 1</span>
-  </div>
+    </div></div>
+  </article>
 
-  <div class="day" data-day="14">
-    <h3>Day 2 — The city <span class="when">Mon 14 Dec</span><span class="todaybadge">TODAY</span></h3>
-    <div class="day-grid"><div>
+  <article class="day chapter" data-day="14">
+    <div class="chapter-bg"><img src="assets/temple.jpg" alt="Padmanabhaswamy Temple gopuram" loading="lazy" style="object-position:50% 55%"></div>
+    <div class="chapter-body"><div class="glass glass-ocean">
+    <div class="card-head"><h3 class="card-title">The city &amp; temple</h3><span class="card-idx">02<span class="todaybadge">TODAY</span></span></div>
+    <div class="card-meta"><div><span>Date</span><b>Mon 14 Dec</b></div><div><span>Focus</span><b>Temple + old city</b></div><div><span>Pace</span><b>One big plan</b></div></div>
+    <hr class="card-rule">
     <ul class="stops">
       <li><time>08:00</time><span><b>Padmanabhaswamy</b> — at the gate by 8:00 for 8:30–10:00 darshan. Temple hours 3:30am–12pm, 4:30–7:20pm. Dhoti/mundu; saree. No phones/cameras inside. <b>Carrier, not pram.</b></span></li>
       <li><time>10:15</time><span><b>Puthen Malika (Kuthira Malika)</b> palace at the temple gate — carved horses, ~30 min.</span></li>
@@ -155,12 +220,17 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
       <li><time>13:15</time><span>Lunch by the temple: <b>Gauri Shankar</b> or <b>Venkadesa Bhavan</b> (see Food). Secretariat side later: Sree Arul Jyothi, Padma Cafe.</span></li>
       <li><time>15:00</time><span><b>Kanakakunnu Palace</b> — lawns + durbar hall, ~20 min.</span></li>
       <li><time>16:00</time><span>Back to Kovalam (40 min), resort by 17:00. Dinner at resort 19:00.</span></li>
-    </ul><span class="tag">Carrier · temple + market</span><span class="tag">Pram · palace grounds</span><span class="tag">Temple kit, Day 2</span></div><figure class="day-photo"><img src="assets/temple.jpg" alt="Padmanabhaswamy Temple gopuram" loading="lazy"></figure></div>
-  </div>
+    </ul><span class="tag">Carrier · temple + market</span><span class="tag">Pram · palace grounds</span><span class="tag">Temple kit, Day 2</span>
+    </div></div>
+  </article>
 
 
-  <div class="day" data-day="15">
-    <h3>Day 3 — Slow morning, Azhimala at sunset <span class="when">Tue 15 Dec</span><span class="todaybadge">TODAY</span></h3>
+  <article class="day chapter" data-day="15">
+    <div class="chapter-bg"><img src="assets/beach-lighthouse.jpg" alt="Kovalam Lighthouse Beach" loading="lazy"></div>
+    <div class="chapter-body"><div class="glass glass-coral">
+    <div class="card-head"><h3 class="card-title">Slow morning &amp; Azhimala</h3><span class="card-idx">03<span class="todaybadge">TODAY</span></span></div>
+    <div class="card-meta"><div><span>Date</span><b>Tue 15 Dec</b></div><div><span>Focus</span><b>Azhimala at sunset</b></div><div><span>Pace</span><b>Slow morning</b></div></div>
+    <hr class="card-rule">
     <ul class="stops">
       <li><time>07:00</time><span><b>Lighthouse Beach</b> before sun/crowd. (06:40 catamaran, 20 min flat sea, pairs with this.)</span></li>
       <li><time>08:30</time><span>Bags to reception — room-move day, you've asked to stay in the same room. Slow morning at the resort and beach after.</span></li>
@@ -170,23 +240,33 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
       <li><time>17:00</time><span>Evening darshan from 17:00 (guide-listed 5:30–11am / 5–8pm — recheck). <b>Tuesdays are its busiest day, and the 15th is a Tuesday.</b></span></li>
       <li><time>18:30</time><span>Samudra sunset, then fancy dinner at The Leela's beachside restaurant.</span></li>
     </ul><span class="tag">Carrier · Azhimala temple</span><span class="tag">Slow morning · pram ok</span>
-  </div>
+    </div></div>
+  </article>
 
-  <div class="day" data-day="16">
-    <h3>Day 4 — Birthday, then home <span class="when">Wed 16 Dec</span><span class="todaybadge">TODAY</span></h3>
+  <article class="day chapter" data-day="16">
+    <div class="chapter-bg"><img src="assets/sunset-palms.jpg" alt="Palms at sunset over the sea" loading="lazy"></div>
+    <div class="chapter-body"><div class="glass glass-sand">
+    <div class="card-head"><h3 class="card-title">Her birthday &amp; home</h3><span class="card-idx">04<span class="todaybadge">TODAY</span></span></div>
+    <div class="card-meta"><div><span>Date</span><b>Wed 16 Dec</b></div><div><span>Focus</span><b>Birthday + fly home</b></div><div><span>Pace</span><b>Easy</b></div></div>
+    <hr class="card-rule">
     <ul class="stops">
       <li><time>07:30</time><span>Breakfast with the cake — her birthday.</span></li>
       <li><time>09:30</time><span>Last swim, or 60-min abhyanga across the nap.</span></li>
       <li><time>12:00</time><span>Checkout. Lunch at the resort.</span></li>
       <li><time>14:45</time><span>Car to TRV (40 min). 6E-6147 TRV 17:30 → BLR 18:50.</span></li>
     </ul><span class="tag">Pram</span><span class="tag">Carry-on only</span>
-  </div>
-</section>
+    </div></div>
+  </article>
 
-<section id="food">
-  <p class="eyebrow">Eating · all pure veg / veg-first</p><h2>Food</h2>
-  <p class="small" style="margin:0">Off this list, ask what the veg dishes are cooked in.</p>
-  <div class="food-grid"><div class="food-copy">
+<section id="food" class="chapter">
+  <div class="chapter-bg"><img src="assets/sadya.jpg" alt="Kerala sadya on a banana leaf" loading="lazy"></div>
+  <div class="chapter-body">
+  <div class="chapter-head"><p class="eyebrow">Eating · all pure veg / veg-first</p><h2>Food</h2>
+  <p class="small">Off this list, ask what the veg dishes are cooked in.</p></div>
+  <div class="glass glass-cafe">
+  <div class="card-head"><h3 class="card-title">City &amp; Kovalam veg picks</h3><span class="card-idx">01</span></div>
+  <div class="card-meta"><div><span>Places</span><b>13 pure veg</b></div><div><span>When</span><b>Day 2 lunch + beach days</b></div><div><span>Style</span><b>Banana leaf + thalis</b></div></div>
+  <hr class="card-rule">
   <h4 class="grp">Near the temple (Day 2 lunch)</h4>
   <ul class="rows">
     <li><b>Gauri Shankar</b> <span class="d">South Nada, East Fort — ada dosa + aviyal, filter coffee. Small/packed, go early. 7:00–14:30, 16:00–20:30.</span></li>
@@ -204,6 +284,13 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
     <li><b>Hindustani Pure Vegetarian</b> <span class="d">Lighthouse Beach Rd, 7:30–22:00 — North Indian, big groups.</span></li>
     <li><b>Lonely Planet Pure Veg</b> <span class="d">Lighthouse Beach Rd — breakfast dosas, big portions.</span></li>
     <li><b>Ananda Pure Veg</b> <span class="d">Kovalam–Poovar road — family AC hall, mild spice, filter coffee. On the way back from Poovar/Azhimala. (Not on the Maps list — no listing exists.)</span></li>
+  </ul>
+  </div>
+  <div class="glass glass-beeswax">
+  <div class="card-head"><h3 class="card-title">Resort &amp; baby food</h3><span class="card-idx">02</span></div>
+  <div class="card-meta"><div><span>Eat at</span><b>The Leela</b></div><div><span>Baby</span><b>Khichdi on request</b></div><div><span>Order</span><b>Cake at the Bistro</b></div></div>
+  <hr class="card-rule">
+  <ul class="rows">
     <li><b>The Leela</b> <span class="d">Tell them the diet at check-in. Baby khichdi on request.</span></li>
   </ul>
   <h4 class="grp">At The Leela</h4>
@@ -214,12 +301,18 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
     <li><b>The Café</b> <span class="d">Lower lobby — Club residents only; Premier Sea View does not include it.</span></li>
     <li><b>Sky Bar / Jazz &amp; Blues</b> <span class="d">Until 3am — not a dinner plan with a baby.</span></li>
   </ul>
-  <div class="warnbox"><b>Order:</b> puttu + kadala, appam + veg stew, idiyappam, ghee roast · sadya (avial, thoran, olan, kalan, pachadi, payasam) · pazham pori, parippu vada, unniyappam, Nendran chips · sambharam, karikku (no ice).</div></div><figure class="sec-photo"><img src="assets/sadya.jpg" alt="Kerala sadya on a banana leaf" loading="lazy"></figure></div>
-</section>
+  <div class="warnbox"><b>Order:</b> puttu + kadala, appam + veg stew, idiyappam, ghee roast · sadya (avial, thoran, olan, kalan, pachadi, payasam) · pazham pori, parippu vada, unniyappam, Nendran chips · sambharam, karikku (no ice).</div></div></div></section>
 
 
-<section id="travel">
-  <p class="eyebrow">Logistics</p><h2>Cabs — not booked yet</h2>
+<div class="chapter">
+  <div class="chapter-bg"><img src="assets/cove.jpg" alt="Sheltered cove near Kovalam" loading="lazy"></div>
+  <div class="chapter-body">
+  <div class="chapter-head"><p class="eyebrow">Logistics · Before you fly</p><h2>Travel &amp; pack</h2></div>
+  <div class="deck2">
+  <article class="glass glass-keppel" id="travel">
+  <div class="card-head"><h3 class="card-title">Cabs — not booked yet</h3><span class="card-idx">01</span></div>
+  <div class="card-meta"><div><span>Mode</span><b>Innova Crysta</b></div><div><span>Seat</span><b>Child seat — ask</b></div><div><span>Status</span><b>Not booked yet</b></div></div>
+  <hr class="card-rule">
   <p class="small">Book an <b>Innova Crysta with a child seat</b> for: airport both ways · Day 1 Poovar run · Day 2 city · Tue 15 Azhimala run. Local taxis/autos carry no infant seats; autos have no seatbelts.</p>
   <ul class="rows">
     <li><b>Avancer Travel</b> <a class="tel" href="tel:+917736677077">+91 77366 77077</a> <span class="d">Kochi-based, Kerala-wide. Only one advertising child seats on request.</span> <a class="mail" href="mailto:info@avancertravel.com">info@avancertravel.com</a></li>
@@ -228,10 +321,11 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
     <li><b>The Leela Kovalam</b> <a class="tel" href="tel:+914713051234">+91 471 305 1234</a> <span class="d">Airport transfer. Dearest, simplest — they already have your booking.</span> <a class="mail" href="mailto:reservations.kovalam@theleela.com">reservations.kovalam@theleela.com</a></li>
   </ul>
   <p class="muted">Numbers read off each operator's own site, 2 Dec 2026.</p>
-</section>
-
-<section id="pack">
-  <p class="eyebrow">Before you fly</p><h2>Book these</h2>
+  </article>
+  <article class="glass glass-almond" id="pack">
+  <div class="card-head"><h3 class="card-title">Book &amp; pack</h3><span class="card-idx">02</span></div>
+  <div class="card-meta"><div><span>To book</span><b>8 things</b></div><div><span>Baby</span><b>Carrier + pram</b></div><div><span>Kits</span><b>Temple · Boat · Beach</b></div></div>
+  <hr class="card-rule">
   <div class="progress"><i id="bar"></i></div><p class="muted" id="pcount" style="margin:0">0 of 8 done · ticks save in this browser</p>
   <div class="check" id="checklist">
     <label><input type="checkbox" data-k="flight"><span>Flights IX-1490 / 6E-6147 — booked</span></label>
@@ -273,12 +367,20 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
     <label><input type="checkbox" data-k="pk-docs"><span>Photo IDs, flight printout, hotel confirmations, cards + cash</span></label>
     <label><input type="checkbox" data-k="pk-tech"><span>Phones, chargers, power bank; spare outfit per person in hand luggage</span></label>
   </div>
-</section>
+  </article>
+  </div>
+  </div>
+</div>
 
 
-<section id="extras">
-  <p class="eyebrow">Only if energy</p><h2>Beaches &amp; extras</h2>
-  <div class="extras-grid"><div class="extras-copy">
+<div class="chapter">
+  <div class="chapter-bg"><img src="assets/houseboat.jpg" alt="Houseboat in the Kerala backwaters" loading="lazy"></div>
+  <div class="chapter-body">
+  <div class="chapter-head"><p class="eyebrow">Only if energy · Checks</p><h2>Extras &amp; checks</h2></div>
+  <article class="glass glass-darlington" id="extras">
+  <div class="card-head"><h3 class="card-title">Beaches &amp; extras</h3><span class="card-idx">01</span></div>
+  <div class="card-meta"><div><span>Count</span><b>8 spots</b></div><div><span>Pace</span><b>Only if energy</b></div><div><span>Swim</span><b>Lifeguards: Lighthouse</b></div></div>
+  <hr class="card-rule">
   <ul class="rows" id="beaches">
     <li><b>Samudra</b> <span class="d">Quietest, longer sand, resorts behind it. 18:00 walk.</span></li>
     <li><b>Hawa</b> <span class="d">Middle, less crowded. Good for late lunch.</span></li>
@@ -288,22 +390,20 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
     <li><b>Halcyon Castle bluff</b> <span class="d">Above Samudra — quiet sunset spot away from Lighthouse crowd.</span></li>
     <li><b>06:40 catamaran</b> <span class="d">Lighthouse Beach, 20 min flat sea — pairs with Day 3, 07:00.</span></li>
     <li><b>Spice gardens — honest answer</b> <span class="d">None near Trivandrum (Thekkady/Munnar/Wayanad are 4h+). Buy at Chalai/Connemara on Day 2. Hands-on veg cooking class in Varkala only fits if a Day 3 must moves.</span></li>
-  </ul></div><figure class="sec-photo"><img src="assets/sunset-palms.jpg" alt="Palms at sunset over the sea" loading="lazy"></figure></div>
-</section>
-
-<section id="verify">
-  <p class="eyebrow">Checks</p><h2>What to recheck</h2>
+  </ul>
+  </article>
+  <article class="glass glass-dimgray" id="verify">
+  <div class="card-head"><h3 class="card-title">Before-you-fly checks</h3><span class="card-idx">02</span></div>
+  <div class="card-meta"><div><span>Booked</span><b>Flights + hotel</b></div><div><span>Car</span><b>Not booked</b></div><div><span>Recheck</span><b>Azhimala — Tuesday</b></div></div>
+  <hr class="card-rule">
   <ul class="rows">
     <li><b>Booked:</b> <span class="d">IX-1490 out, 6E-6147 back, 3 nights at The Leela.</span></li>
     <li><b>Azhimala Tue:</b> <span class="d">Tuesdays busiest; 15 Dec is a Tuesday. Guide hours 5:30–11am / 5–8pm — recheck before going.</span></li>
     <li><b>Poovar boats:</b> <span class="d">Timings vary by operator; private boats checked include baby life jackets. Pure-veg floating restaurant is at Golden Sand Beach — the other one is non-veg. No swimming at estuary mouth.</span></li>
     <li><b>Second reservation:</b> <span class="d">One night, “2 adults, 1 child” — confirm it's intended, and same room across all 3 nights.</span></li>
   </ul>
-</section>
-</main>
-
-<div style="padding-bottom:0">
-<details id="signature">
+  </article>
+<details id="signature" class="glass-light">
   <summary>Trivandrum landmarks — one line each</summary>
   <ul class="rows">
     <li><b>Padmanabhaswamy</b> <span class="d">East Fort · on plan. Vishnu on Anantha; 3:30am–12pm, 4:30–7:20pm; Hindus only.</span></li>
@@ -316,7 +416,7 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
     <li><b>Shankumugham Beach</b> <span class="d">By airport. Arattu procession ends here; runway closes for it.</span></li>
   </ul>
 </details>
-<details id="walks">
+<details id="walks" class="glass-light">
   <summary>Guided walks — optional, nothing booked</summary>
   <p class="small">Monday works without one. Ratings/coverage from listings, 2 Dec 2026; prices on the listings.</p>
   <ul class="rows">
@@ -327,11 +427,13 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
   </ul>
   <p class="muted">Dress code: dhoti for men; saree/half-saree for women; no salwar. Non-Hindus cannot enter Padmanabhaswamy.</p>
 </details>
+  </div>
 </div>
+</main>
 
 <footer><div class="wrap">
-  <h4>Kerala, Slowly — 13–16 Dec 2026</h4>
-  <p style="margin:0"><a href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Google Maps list (22 places)</a> · <a href="kerala-plan.pdf?v=ccda2bf">Download PDF</a> · <a href="#top">Back to top ↑</a></p>
+  <h4><a href="/trips/">← Trips</a> · Kerala, Slowly — 13–16 Dec 2026</h4>
+  <p style="margin:0"><a href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Google Maps list (22 places)</a> · <a href="kerala-plan.pdf?v=651a32b">Download PDF</a> · <a href="#top">Back to top ↑</a></p>
   <details><summary>Sources &amp; credits</summary>
     <p><a href="https://avancertravel.com/family-tour-transport-kerala">Avancer Travel — child seats</a> · <a href="https://www.padmanabhaswamytemple.com/best-time-to-visit/">Temple guide</a> · <a href="https://padmanabhaswamy.in/dress-code">Dress code</a> · <a href="https://www.drikpanchang.com/vrats/ekadashidates.html">Ekadasi dates</a><br>
     <a href="https://en.wikipedia.org/wiki/Aazhimala_Shiva_Temple">Azhimala</a> · <a href="https://www.poovarboating.com/">Poovar jetty</a> · <a href="https://cruoo.com/blog/poovar-boating-first-timers-guide">Poovar guide</a><br>
