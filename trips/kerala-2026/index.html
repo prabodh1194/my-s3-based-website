@@ -62,13 +62,18 @@ a.mail{font-size:.85rem;word-break:break-all}
 .warnbox{background:#FBEADD;border-left:5px solid var(--grenadine);border-radius:0;color:#2A211C;padding:8px 10px;margin:8px 0;font-size:.92rem}
 .strip{margin:0 0 14px}
 .strip img{width:100%;height:118px;object-fit:cover;display:block}
-@media(min-width:901px){section.has-photo{padding-right:max(24px,calc((100% - 1400px)/2 + min(34vw,440px)))}section.has-photo .strip{position:absolute;top:0;right:0;bottom:0;width:min(34vw,440px);margin:0}section.has-photo .strip img{height:100%;min-height:100%}}
-.day{padding:10px 0 4px;border-top:1px dashed var(--line)}.day:first-of-type{border-top:0}
-.day h3{margin-bottom:2px}.day h3 .when{font-family:var(--mono);font-size:.72rem;color:var(--onpaper);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+@media(min-width:901px){section.has-photo{padding-right:max(24px,calc((100% - 1400px)/2 + min(34vw,440px)))}section.has-photo .strip{position:absolute;top:0;right:0;bottom:0;width:min(34vw,440px);margin:0}section.has-photo .strip img{height:100%;min-height:100%}section.has-photo .day{padding-right:calc(max(24px,calc((100vw - 1400px)/2)) + min(34vw,440px))}}
+.day{padding:18px max(24px,calc((100vw - 1400px)/2)) 14px;margin:0 calc(-1 * max(24px,calc((100vw - 1400px)/2)));border-top:1px solid var(--ink);color:var(--body)}
+.day[data-day="13"]{background:var(--darlington)}
+.day[data-day="14"]{background:var(--keppel)}
+.day[data-day="15"]{background:var(--beeswax)}
+.day[data-day="16"]{background:var(--gold)}
+.day b{color:var(--ink)}
+.day h3{margin-bottom:2px}.day h3 .when{font-family:var(--mono);font-size:.72rem;color:var(--ink);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 .stops{list-style:none;margin:6px 0 4px;padding:0}.stops li{display:grid;grid-template-columns:50px 1fr;gap:8px;padding:5px 0;border-bottom:1px dotted rgba(18,33,28,.09);font-size:.95rem}
-.stops li:last-child{border-bottom:0}.stops time{font-family:var(--mono);color:var(--onpaper);font-weight:700;font-size:.8rem;font-variant-numeric:tabular-nums;padding-top:3px}
+.stops li:last-child{border-bottom:0}.stops time{font-family:var(--mono);color:var(--ink);font-weight:700;font-size:.8rem;font-variant-numeric:tabular-nums;padding-top:3px}
 .tag{display:inline-block;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1.5px solid var(--ink);color:var(--ink);border-radius:0;padding:2px 8px;margin:4px 4px 0 0;background:rgba(255,253,248,.6)}
-.day.today{background:var(--fire);color:var(--ink);border-radius:0;padding-left:8px;padding-right:8px}
+.day.today{background:var(--fire);color:var(--ink);border-radius:0}
 .day.today h3,.day.today .when,.day.today .stops time{color:var(--ink)}
 .day.today .tag{background:var(--white-card)}
 .todaybadge{display:none;font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--paper);background:var(--ink);border-radius:0;padding:2px 8px;vertical-align:middle;margin-left:6px}
@@ -88,14 +93,14 @@ h4.grp{margin:14px 0 2px;font-family:var(--mono);font-size:11px;font-weight:700;
 footer{background:var(--bg);color:#9AA6B2;padding:18px 0 22px;margin-top:22px;font-size:.86rem}
 footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1px solid rgba(255,255,255,.2);padding:10px 0 2px;background:transparent}footer summary{font-family:var(--mono);font-size:.85rem;color:#EDEFF2}
 @media(min-width:700px){body{font-size:16.5px}}
-@media(max-width:820px){.wrap,section,details,.top,.chips{padding-inline:16px}section.has-photo .strip{margin:0 -16px 14px}section.has-photo .strip img{height:190px}}
-@media print{@page{margin:12mm}.navwrap,footer,.strip,header.hero .bgimg,header.hero .scrim{display:none}body{background:#fff;font-size:11pt;line-height:1.4}section{padding:8px 10px;margin-top:8px;background:#fff!important;color:var(--ink)!important;border-color:#bbb}section.has-photo{padding-right:10px}section .small,section .muted,.rows .d{color:var(--body)!important}section h2,section h3{color:var(--ink)!important}#signature,#walks{display:none}a.tel{background:none;color:var(--ink);border:1px solid #999}header.hero{background:#fff;color:var(--ink)}header.hero h1,header.hero .sub{color:var(--ink)}header.hero .eyebrow{color:var(--onpaper)}.day.today{background:none}}
+@media(max-width:820px){.wrap,section,details,.top,.chips{padding-inline:16px}section.has-photo .strip{margin:0 -16px 14px}section.has-photo .strip img{height:190px}.day{margin-inline:-16px;padding-inline:16px}}
+@media print{@page{margin:12mm}.navwrap,footer,.strip,header.hero .bgimg,header.hero .scrim{display:none}body{background:#fff;font-size:11pt;line-height:1.4}section{padding:8px 10px;margin-top:8px;background:#fff!important;color:var(--ink)!important;border-color:#bbb}section.has-photo{padding-right:10px}section .small,section .muted,.rows .d{color:var(--body)!important}section h2,section h3{color:var(--ink)!important}#signature,#walks{display:none}a.tel{background:none;color:var(--ink);border:1px solid #999}header.hero{background:#fff;color:var(--ink)}header.hero h1,header.hero .sub{color:var(--ink)}header.hero .eyebrow{color:var(--onpaper)}.day{margin:0;padding:8px 10px;background:#fff!important}.day.today{background:none}}
 </style>
 </head>
 <body>
 <div class="navwrap">
   <div class="top"><a href="/" style="color:inherit;text-decoration:none"><b>Prabodh Agarwal</b></a><span class="muted">13–16 Dec</span>
-    <span class="sp"><a href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Maps list</a><a href="kerala-plan.pdf?v=49cc4ef">PDF</a></span></div>
+    <span class="sp"><a href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Maps list</a><a href="kerala-plan.pdf?v=e83a743">PDF</a></span></div>
   <nav class="chips">
     <a class="chip" href="/trips/">Trips</a><a class="chip" href="#days">Days</a><a class="chip" href="#food">Food</a><a class="chip" href="#travel">Cabs</a><a class="chip" href="#pack">Book / pack</a><a class="chip" href="#extras">Extras</a><a class="chip" href="#verify">Checks</a>
   </nav>
@@ -324,7 +329,7 @@ footer h4{color:#EDEFF2}footer a{color:var(--ember)}footer details{border-top:1p
 
 <footer><div class="wrap">
   <h4>Kerala, Slowly — 13–16 Dec 2026</h4>
-  <p style="margin:0"><a href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Google Maps list (22 places)</a> · <a href="kerala-plan.pdf?v=49cc4ef">Download PDF</a> · <a href="#top">Back to top ↑</a></p>
+  <p style="margin:0"><a href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Google Maps list (22 places)</a> · <a href="kerala-plan.pdf?v=e83a743">Download PDF</a> · <a href="#top">Back to top ↑</a></p>
   <details><summary>Sources &amp; credits</summary>
     <p><a href="https://avancertravel.com/family-tour-transport-kerala">Avancer Travel — child seats</a> · <a href="https://www.padmanabhaswamytemple.com/best-time-to-visit/">Temple guide</a> · <a href="https://padmanabhaswamy.in/dress-code">Dress code</a> · <a href="https://www.drikpanchang.com/vrats/ekadashidates.html">Ekadasi dates</a><br>
     <a href="https://en.wikipedia.org/wiki/Aazhimala_Shiva_Temple">Azhimala</a> · <a href="https://www.poovarboating.com/">Poovar jetty</a> · <a href="https://cruoo.com/blog/poovar-boating-first-timers-guide">Poovar guide</a><br>
