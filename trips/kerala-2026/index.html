@@ -87,7 +87,10 @@ h4{font-family:var(--sans);font-size:1rem;margin:0 0 6px}
 .glance{margin-top:26px}
 .card-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
 .card-title{font-size:clamp(26px,3vw,38px);color:inherit;margin:0}
-.card-idx{font-family:var(--mono);font-size:20px;font-weight:600;flex:none}
+.card-idx{font-family:var(--serif);font-style:italic;font-weight:600;font-size:34px;line-height:1;flex:none;color:rgba(252,226,166,.92)}
+.glass-almond .card-idx,.glass-sand .card-idx,.glass-beeswax .card-idx,.glass-darlington .card-idx{color:rgba(168,52,18,.82)}
+.card-title em{font-style:italic;font-weight:400;color:#FCE2A6}
+.glass-almond .card-title em,.glass-sand .card-title em,.glass-beeswax .card-title em,.glass-darlington .card-title em{color:#A83412}
 .todaybadge{display:none;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.08em;color:#142024;background:var(--coral);border-radius:999px;padding:3px 9px;vertical-align:middle;margin-left:8px}
 .day.today .todaybadge{display:inline-block}
 .day.today .glass{box-shadow:0 0 0 3px rgba(255,111,97,.85),0 24px 60px rgba(10,24,30,.24)}
@@ -104,13 +107,27 @@ a.mail{word-break:break-all}
 .rows li{padding:12px 0;border-bottom:1px solid rgba(127,127,127,.38);font-size:.95rem}
 .rows li:last-child{border-bottom:0}
 .rows b{font-weight:700}
-.stops{list-style:none;margin:8px 0 4px;padding:0}
-.stops li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid rgba(127,127,127,.38);font-size:.97rem}
+.stops{list-style:none;margin:8px 0 4px;padding:0 0 0 20px;border-left:1.5px dashed rgba(127,127,127,.45);position:relative}
+.glass-palm .stops,.glass-ocean .stops,.glass-coral .stops{border-left-color:rgba(255,255,255,.30)}
+.glass-sand .stops{border-left-color:rgba(24,26,31,.22)}
+.stops li{display:grid;grid-template-columns:76px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid rgba(127,127,127,.30);font-size:.97rem;position:relative}
 .stops li:last-child{border-bottom:0}
-.stops time{font-family:var(--mono);font-weight:600;font-size:.82rem;padding-top:3px;color:inherit}
+.stops li::before{content:"";position:absolute;left:-25px;top:20px;width:8px;height:8px;border-radius:50%;background:#FCE2A6}
+.glass-sand .stops li::before{background:#A83412}
+.stops time{font-family:var(--mono);font-weight:600;font-size:.8rem;padding:3px 8px;border-radius:999px;text-align:center;background:rgba(10,24,30,.38);color:#FCE2A6;border:1px solid rgba(252,226,166,.45)}
+.glass-sand .stops time{background:rgba(252,226,166,.20);color:#0E5A63;border-color:rgba(14,90,99,.35)}
+.stops li b{font-family:var(--serif);font-weight:600;font-size:17.5px;color:#FFF0C9}
+.glass-coral .stops li b{color:#FFFDF9}
+.glass-sand .stops li b{color:#0E5A63}
 .tag{display:inline-block;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border:1px solid currentColor;border-radius:999px;padding:3px 10px;margin:10px 4px 0 0;background:rgba(255,255,255,.14)}
-.rate{font-family:var(--mono);font-size:11px;font-weight:600;border:1px solid currentColor;border-radius:999px;padding:2px 8px;margin-left:6px;white-space:nowrap;background:rgba(255,255,255,.14)}
-h4.grp{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:22px 0 4px;color:inherit}
+.rate{font-family:var(--mono);font-size:11px;font-weight:600;border:1px solid rgba(18,32,38,.25);border-radius:999px;padding:2px 8px;margin-left:6px;white-space:nowrap;background:#F3C669;color:#181A1F}
+.prio{display:inline-block;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.04em;border-radius:999px;padding:3px 9px;margin-right:6px;vertical-align:1px;white-space:nowrap}
+.prio1{background:#F3C669;color:#181A1F}
+.prio3{background:#FFD6BA;color:#181A1F}
+.prio-bonus{background:#B8F2E6;color:#0D3B3E}
+.callout{font-style:italic;font-weight:600;color:#FFFDF9}
+h4.grp{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:22px 0 4px;color:inherit;border-left:4px solid #F3C669;padding-left:10px}
+.glass-almond .grp,.glass-beeswax .grp,.glass-darlington .grp{border-left-color:#A83412}
 /* ---------- deck ---------- */
 .deck2{display:grid;gap:22px;width:100%;max-width:960px;margin:0 auto}
 .deck2 .glass{margin:0;max-width:none}
@@ -146,7 +163,7 @@ body{background:#fff;font-size:11pt;line-height:1.45}
 .glass *,details.glass-light *{color:var(--ink)!important}
 a.tel{background:none;border:1px solid #999}
 #signature,#walks{display:none}
-.day.today .glass{box-shadow:none}
+.day.today .glass{box-shadow:none}.stops time,.prio,.rate{background:#fff!important;border-color:#999}
 }
 
 </style>
@@ -155,7 +172,7 @@ a.tel{background:none;border:1px solid #999}
 <nav class="topnav">
   <div class="nav-left"><a class="nav-back" href="/trips/">← Trips</a><a class="nav-word" href="/">Prabodh Agarwal</a></div>
   <div class="nav-links"><a href="#days">Days</a><a href="#food">Food</a><a href="#travel">Travel</a><a href="#pack">Pack</a><a href="#extras">Extras</a><a href="#verify">Checks</a></div>
-  <div class="nav-right"><a class="nav-pill" href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Maps</a><a class="nav-pill" href="kerala-plan.pdf?v=e674643">PDF</a></div>
+  <div class="nav-right"><a class="nav-pill" href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Maps</a><a class="nav-pill" href="kerala-plan.pdf?v=25b2564">PDF</a></div>
 </nav>
 
 
@@ -166,10 +183,10 @@ a.tel{background:none;border:1px solid #999}
   <p class="eyebrow">Kovalam · Kerala · 13–16 Dec 2026</p>
   <h1>Kerala, <em>Slowly</em></h1>
   <p class="sub">2 adults · a five-month-old · pure vegetarian · her birthday on Wed 16th morning.</p>
-  <div class="pills"><span class="pill warn">Car not booked yet</span><span class="pill">Flights + hotel booked</span><span class="pill">40 min TRV → Kovalam</span></div>
+  <div class="pills"><span class="pill warn">Mon + Tue 8h cab booked</span><span class="pill">Flights + hotel booked</span><span class="pill">40 min TRV → Kovalam</span></div>
   </div>
   <div class="glass glass-almond glance">
-  <div class="card-head"><h2 class="card-title">At a glance</h2></div>
+  <div class="card-head"><h2 class="card-title">At a <em>glance</em></h2></div>
   <div class="card-meta"><div><span>Outbound</span><b>IX-1490 · 10:50 → 12:20</b></div><div><span>Return</span><b>6E-6147 · 17:30 → 18:50</b></div><div><span>The Leela Kovalam</span><b>3 nights <a class="tel" href="tel:+914713051234">Call</a></b></div></div>
   <hr class="card-rule">
   <ul class="rows">
@@ -185,35 +202,35 @@ a.tel{background:none;border:1px solid #999}
 
 <main>
   <article class="day chapter" id="days" data-day="13">
-    <div class="chapter-bg"><img src="assets/poovar.jpg" alt="Boat in the Poovar backwaters" loading="lazy"></div>
+    <div class="chapter-bg"><img src="assets/beach-lighthouse.jpg" alt="Kovalam Lighthouse Beach" loading="lazy"></div>
     <div class="chapter-body"><div class="chapter-head"><p class="eyebrow">Itinerary</p><h2>Days</h2></div><div class="glass glass-palm">
-    <div class="card-head"><h3 class="card-title">Arrive &amp; Poovar</h3><span class="card-idx">01<span class="todaybadge">TODAY</span></span></div>
-    <div class="card-meta"><div><span>Date</span><b>Sun 13 Dec</b></div><div><span>Focus</span><b>Land + backwaters</b></div><div><span>Pace</span><b>Slow</b></div></div>
+    <div class="card-head"><h3 class="card-title">Arrive &amp; <em>slow discovery</em></h3><span class="card-idx">01<span class="todaybadge">TODAY</span></span></div>
+    <div class="card-meta"><div><span>Date</span><b>Sun 13 Dec</b></div><div><span>Focus</span><b>Check-in + chill walk</b></div><div><span>Pace</span><b>Zero agenda</b></div></div>
     <hr class="card-rule">
     <ul class="stops">
-      <li><time>10:50</time><span>IX-1490, BLR → TRV. Land 12:20, driver at arrivals, 40 min to Kovalam.</span></li>
-      <li><time>14:00</time><span>Check in (crib). Tell reception her birthday is on the 16th.</span></li>
-      <li><time>15:30</time><span><b>Poovar backwaters</b> (~30 min south). Private boat 1–1.5 hr, shaded mangrove channels → Golden Sand Beach estuary. Life jackets for all incl. baby. Pure-veg floating restaurant at the beach stop. Book: <a class="tel" href="tel:+918714791924">Poovar Boating</a> Do not swim at the estuary mouth.</span></li>
-      <li><time>return</time><span><b>Optional, energy permitting:</b> Maheswaram Shiva temple, Chenkal (~17 min from jetty, 15 km from Kovalam) — 111 ft Shivling, world's tallest. Outside viewing is the baby-friendly version; phones/bags barred inside. Hours 4:30am–12pm, 4:30–8pm.</span></li>
-      <li><time>17:45</time><span>Back at resort. Dinner at the resort 18:30.</span></li>
-    </ul><span class="tag">Pram · resort</span><span class="tag">Boat kit, Day 1</span>
+      <li><time>12:20</time><span>Land TRV (IX-1490) → 40 min drive to The Leela Kovalam (~13:15 check-in).</span></li>
+      <li><time>afternoon</time><span>Unpack, baby settles in, light lunch &amp; unhurried settle at the resort.</span></li>
+      <li><time>16:30</time><span>Slow walk around the cliff paths, resort pools, private beach, and Lighthouse Beach promenade — just discover the place at your own pace.</span></li>
+      <li><time>18:00</time><span>Sunset by the Arabian Sea, easy dinner at the resort.</span></li>
+    </ul><span class="tag">Pram ok · cliff &amp; beach paths</span><span class="tag">Zero agenda · no cab needed</span>
     </div></div>
   </article>
 
   <article class="day chapter" data-day="14">
-    <div class="chapter-bg"><img src="assets/beach-lighthouse.jpg" alt="Kovalam Lighthouse Beach" loading="lazy"></div>
+    <div class="chapter-bg"><img src="assets/poovar.jpg" alt="Boat in the Poovar backwaters" loading="lazy"></div>
     <div class="chapter-body"><div class="glass glass-coral">
-    <div class="card-head"><h3 class="card-title">Slow morning &amp; Azhimala</h3><span class="card-idx">02<span class="todaybadge">TODAY</span></span></div>
-    <div class="card-meta"><div><span>Date</span><b>Mon 14 Dec</b></div><div><span>Focus</span><b>Resort + Azhimala sunset</b></div><div><span>Pace</span><b>Slow morning</b></div></div>
+    <div class="card-head"><h3 class="card-title">Poovar backwaters &amp; <em>Azhimala</em></h3><span class="card-idx">02<span class="todaybadge">TODAY</span></span></div>
+    <div class="card-meta"><div><span>Date</span><b>Mon 14 Dec</b></div><div><span>Focus</span><b>8h cab · Poovar + Azhimala</b></div><div><span>Pace</span><b>Outdoorsy + midday nap</b></div></div>
     <hr class="card-rule">
     <ul class="stops">
-      <li><time>07:00</time><span><b>Lighthouse Beach</b> before sun/crowd. (06:40 catamaran, 20 min flat sea, pairs with this.)</span></li>
-      <li><time>morning</time><span><b>Slow morning</b> at The Leela pools/beach. <b>Optional, if energy:</b> Vizhinjam lighthouse climb (142 steps, three-beach view; check lift with carrier — note some guides list Mondays closed, verify locally) or Vellayani Lake boats (~7 km, ~1 hr; carry water/snacks, no swimming/lifeguards). Both detailed in Extras.</span></li>
-      <li><time>12:30</time><span>Light lunch + baby nap at the resort.</span></li>
-      <li><time>16:30</time><span>Car south to <b>Azhimala Shiva Temple</b>, Pulinkudi (~30 min) — 58 ft Gangadhareshwara Shiva on a cliff rock.</span></li>
-      <li><time>17:00</time><span>Evening darshan (guide-listed 5:30–11am / 5–8pm — recheck). <b>Quiet Monday instead of crowded Tuesday!</b></span></li>
-      <li><time>18:30</time><span>Samudra sunset, then dinner at The Leela's beachside restaurant.</span></li>
-    </ul><span class="tag">Carrier · Azhimala temple</span><span class="tag">Slow morning · pram ok</span>
+      <li><time>07:00</time><span>Optional early Lighthouse Beach stroll + unhurried resort breakfast.</span></li>
+      <li><time>10:00</time><span><b>8h cab starts:</b> drive south to Poovar Backwaters (~35–40 min).</span></li>
+      <li><time>10:40</time><span><b>Private shaded Poovar shikara</b> (~1.5 hrs) — calm Neyyar mangrove estuary &amp; golden sandbar where river meets the Arabian Sea. Pram stays in cab; baby in carrier/lap under canopy. Book: <a class="tel" href="tel:+918714791924">Poovar Boating</a></span></li>
+      <li><time>12:15</time><span>Drive back to The Leela (~35 min) for lunch &amp; baby's midday AC nap (cab stays on your 8h clock).</span></li>
+      <li><time>16:15</time><span>Cab south to <b>Azhimala Shiva Temple</b>, Pulinkudi (~25 min) — 58 ft Gangadhareshwara Shiva on a cliff rock.</span></li>
+      <li><time>16:45</time><span>Evening darshan &amp; golden hour (<span class="callout">Quiet Monday instead of crowded Tuesday!</span> Guide-listed 5:30–11am / 5–8pm — recheck). Back at The Leela by ~18:15 (wraps cleanly inside your 8h cab window).</span></li>
+      <li><time>19:00</time><span>Dinner at The Leela's beachside restaurant.</span></li>
+    </ul><span class="tag">8h cab · Day 1</span><span class="tag">Carrier · shikara &amp; Azhimala</span><span class="tag">Midday resort nap built in</span>
     </div></div>
   </article>
 
@@ -221,15 +238,15 @@ a.tel{background:none;border:1px solid #999}
   <article class="day chapter" data-day="15">
     <div class="chapter-bg"><img src="assets/temple.jpg" alt="Padmanabhaswamy Temple gopuram" loading="lazy" style="object-position:50% 55%"></div>
     <div class="chapter-body"><div class="glass glass-ocean">
-    <div class="card-head"><h3 class="card-title">The city, temple &amp; palaces</h3><span class="card-idx">03<span class="todaybadge">TODAY</span></span></div>
+    <div class="card-head"><h3 class="card-title">The city, temple &amp; <em>palaces</em></h3><span class="card-idx">03<span class="todaybadge">TODAY</span></span></div>
     <div class="card-meta"><div><span>Date</span><b>Tue 15 Dec</b></div><div><span>Focus</span><b>Temple + palace + sweet bites</b></div><div><span>Pace</span><b>4–5 hr cap · easy bail-out</b></div></div>
     <hr class="card-rule">
     <ul class="stops">
-      <li><time>07:30</time><span>Leave The Leela (40 min drive; drop bags at reception first if rooms aren't merged).</span></li>
-      <li><time>08:10</time><span>[Priority 1 · Must] <b>Padmanabhaswamy Temple</b> — 08:30–10:00 darshan. Dhoti/mundu; saree. No phones/cameras inside. <b>Carrier, not pram.</b> Quick look at Padmatheertham tank.</span></li>
-      <li><time>10:00</time><span>[Priority 2 · Must] <b>Kuthira Malika (Puthen Malika) Palace</b> — 2 min walk from the temple gate (open Tue 8:30–12:30). 122 carved wooden horses, cool timber halls (~35–40 min).</span></li>
-      <li><time>10:45</time><span>[Priority 3 · Sweet Bite] <b>Sweet bite &amp; coffee</b> right by East Fort: hot Boli + Payasam at Maha Boli (★ 4.1 · 535) or Maha Chips (★ 4.3 · 5.9k), + crisp dosa/coffee at Venkadesa Bhavan (★ 4.1 · 2.3k). (Clean bail-out #1: if baby is done, head straight back — home by 11:45 with temple, palace &amp; sweets all ticked!)</span></li>
-      <li><time>11:20</time><span>[Bonus · Only if baby's still smiling] <b>Optional (~45 min):</b> Napier Museum &amp; Sree Chitra Art Gallery (open Tue; Raja Ravi Varma canvases + shaded pram park) or Kanakakunnu Palace lawns.</span></li>
+      <li><time>07:30</time><span><b>8h cab booked (Day 2)</b> — planned 4–5 hr cap so you have full buffer and instant abort back to The Leela anytime. Leave The Leela (40 min drive; drop bags at reception first if rooms aren't merged).</span></li>
+      <li><time>08:10</time><span><span class="prio prio1">Priority 1 · Must</span> <b>Padmanabhaswamy Temple</b> — 08:30–10:00 darshan. Dhoti/mundu; saree. No phones/cameras inside. <b>Carrier, not pram.</b> Quick look at Padmatheertham tank.</span></li>
+      <li><time>10:00</time><span><span class="prio prio1">Priority 2 · Must</span> <b>Kuthira Malika (Puthen Malika) Palace</b> — 2 min walk from the temple gate (open Tue 8:30–12:30). 122 carved wooden horses, cool timber halls (~35–40 min).</span></li>
+      <li><time>10:45</time><span><span class="prio prio3">Priority 3 · Sweet Bite</span> <b>Sweet bite &amp; coffee</b> right by East Fort: hot Boli + Payasam at Maha Boli (★ 4.1 · 535) or Maha Chips (★ 4.3 · 5.9k), + crisp dosa/coffee at Venkadesa Bhavan (★ 4.1 · 2.3k). (<span class="callout">Bail-out #1</span>: if baby is done, head straight back — home by 11:45 with temple, palace &amp; sweets all ticked!)</span></li>
+      <li><time>11:20</time><span><span class="prio prio-bonus">Bonus · Baby happy</span> <b>Optional (~45 min):</b> Napier Museum &amp; Sree Chitra Art Gallery (open Tue; Raja Ravi Varma canvases + shaded pram park) or Kanakakunnu Palace lawns.</span></li>
       <li><time>12:15</time><span>Drive back to Kovalam (40 min) → back at The Leela by 13:00 for lunch, baby nap &amp; slow afternoon.</span></li>
     </ul><span class="tag">Carrier · temple</span><span class="tag">Pram · palaces &amp; gardens</span><span class="tag">Temple kit, Day 3</span>
     </div></div>
@@ -238,7 +255,7 @@ a.tel{background:none;border:1px solid #999}
   <article class="day chapter" data-day="16">
     <div class="chapter-bg"><img src="assets/sunset-palms.jpg" alt="Palms at sunset over the sea" loading="lazy"></div>
     <div class="chapter-body"><div class="glass glass-sand">
-    <div class="card-head"><h3 class="card-title">Her birthday &amp; home</h3><span class="card-idx">04<span class="todaybadge">TODAY</span></span></div>
+    <div class="card-head"><h3 class="card-title">Her birthday &amp; <em>home</em></h3><span class="card-idx">04<span class="todaybadge">TODAY</span></span></div>
     <div class="card-meta"><div><span>Date</span><b>Wed 16 Dec</b></div><div><span>Focus</span><b>Birthday + fly home</b></div><div><span>Pace</span><b>Easy</b></div></div>
     <hr class="card-rule">
     <ul class="stops">
@@ -256,7 +273,7 @@ a.tel{background:none;border:1px solid #999}
   <div class="chapter-head"><p class="eyebrow">Eating · all pure veg / veg-first</p><h2>Food</h2>
   <p class="small">Off this list, ask what the veg dishes are cooked in.</p></div>
   <div class="glass glass-cafe">
-  <div class="card-head"><h3 class="card-title">Sweet bites, coffee &amp; light veg</h3><span class="card-idx">01</span></div>
+  <div class="card-head"><h3 class="card-title">Sweet bites, coffee &amp; <em>light veg</em></h3><span class="card-idx">01</span></div>
   <div class="card-meta"><div><span>Spots</span><b>10 curated spots</b></div><div><span>Style</span><b>Sweet bites + tiffin</b></div><div><span>Source</span><b>Google Maps · Nov 2026</b></div></div>
   <hr class="card-rule">
   <h4 class="grp">Small sweet bites · Trivandrum</h4>
@@ -280,7 +297,7 @@ a.tel{background:none;border:1px solid #999}
   </ul>
   </div>
   <div class="glass glass-beeswax">
-  <div class="card-head"><h3 class="card-title">Resort &amp; baby food</h3><span class="card-idx">02</span></div>
+  <div class="card-head"><h3 class="card-title">Resort &amp; <em>baby food</em></h3><span class="card-idx">02</span></div>
   <div class="card-meta"><div><span>Eat at</span><b>The Leela</b></div><div><span>Baby</span><b>Khichdi on request</b></div><div><span>Order</span><b>Cake at the Bistro</b></div></div>
   <hr class="card-rule">
   <ul class="rows">
@@ -303,10 +320,10 @@ a.tel{background:none;border:1px solid #999}
   <div class="chapter-head"><p class="eyebrow">Logistics · Before you fly</p><h2>Travel &amp; pack</h2></div>
   <div class="deck2">
   <article class="glass glass-keppel" id="travel">
-  <div class="card-head"><h3 class="card-title">Cabs — not booked yet</h3><span class="card-idx">01</span></div>
-  <div class="card-meta"><div><span>Mode</span><b>Innova Crysta</b></div><div><span>Seat</span><b>Child seat — ask</b></div><div><span>Status</span><b>Not booked yet</b></div></div>
+  <div class="card-head"><h3 class="card-title">Cabs — <em>Mon + Tue booked</em></h3><span class="card-idx">01</span></div>
+  <div class="card-meta"><div><span>Mode</span><b>Innova Crysta</b></div><div><span>Seat</span><b>Child seat — ask</b></div><div><span>Status</span><b>Mon + Tue booked</b></div></div>
   <hr class="card-rule">
-  <p class="small">Book an <b>Innova Crysta with a child seat</b> for: airport both ways · Day 1 Poovar run · Mon 14 Azhimala run · Tue 15 city day. Local taxis/autos carry no infant seats; autos have no seatbelts.</p>
+  <p class="small"><b>8h/day cab booked for Mon 14 (Poovar + Azhimala) &amp; Tue 15 (Trivandrum).</b> Only airport transfers left: Sun 13 arrival &amp; Wed 16 departure (Leela transfer or TRV prepaid). Ask about a child seat for airport transfers; local taxis/autos carry no infant seats; autos have no seatbelts.</p>
   <ul class="rows">
     <li><b>Avancer Travel</b> <a class="tel" href="tel:+917736677077">+91 77366 77077</a> <span class="d">Kochi-based, Kerala-wide. Only one advertising child seats on request.</span> <a class="mail" href="mailto:info@avancertravel.com">info@avancertravel.com</a></li>
     <li><b>Kerala Dayz</b> <a class="tel" href="tel:+919947759971">+91 99477 59971</a> <span class="d">Fixed fares Kerala-wide. Nothing on child seats — ask.</span> <a class="mail" href="mailto:info@keraladayz.com">info@keraladayz.com</a></li>
@@ -316,7 +333,7 @@ a.tel{background:none;border:1px solid #999}
   <p class="muted">Numbers read off each operator's own site, 2 Dec 2026.</p>
   </article>
   <article class="glass glass-almond" id="pack">
-  <div class="card-head"><h3 class="card-title">Book &amp; pack</h3><span class="card-idx">02</span></div>
+  <div class="card-head"><h3 class="card-title">Book &amp; <em>pack</em></h3><span class="card-idx">02</span></div>
   <div class="card-meta"><div><span>To book</span><b>8 things</b></div><div><span>Baby</span><b>Carrier + pram</b></div><div><span>Kits</span><b>Temple · Boat · Beach</b></div></div>
   <hr class="card-rule">
   <div class="progress"><i id="bar"></i></div><p class="muted" id="pcount" style="margin:0">0 of 8 done · ticks save in this browser</p>
@@ -325,8 +342,8 @@ a.tel{background:none;border:1px solid #999}
     <label><input type="checkbox" data-k="hotel"><span>The Leela, 3 nights, two reservations — booked</span></label>
     <label><input type="checkbox" data-k="hotel-mail"><span>Call the hotel: one room, crib, birthday, breakfast included?</span></label>
     <label><input type="checkbox" data-k="room2"><span>Confirm the second reservation is a room you meant to book</span></label>
-    <label><input type="checkbox" data-k="cab"><span>Book Innova Crysta + child seat — airport, Poovar, city day, 15 Dec</span></label>
-    <label><input type="checkbox" data-k="poovar"><span>Poovar private boat, Sun 13 afternoon — life jackets for the baby</span></label>
+    <label><input type="checkbox" data-k="cab"><span>Airport transfers Sun 13 + Wed 16 — Leela transfer or TRV prepaid (Mon/Tue 8h cab booked)</span></label>
+    <label><input type="checkbox" data-k="poovar"><span>Poovar private boat, Mon 14 ~10:40 — life jackets for the baby</span></label>
     <label><input type="checkbox" data-k="azhimala"><span>Azhimala, Mon 14 17:00 — recheck timings (dodged Tuesday rush)</span></label>
     <label><input type="checkbox" data-k="pack"><span>Carrier, pram, repellent, stroller fan, temple clothes packed</span></label>
   </div>
@@ -349,7 +366,7 @@ a.tel{background:none;border:1px solid #999}
   <h4 class="grp">Packing — day kits</h4>
   <div class="check">
     <label><input type="checkbox" data-k="pk-temple"><span><b>Temple (Day 3):</b> dhoti/mundu, saree, slip-off sandals, zip pouch for locker</span></label>
-    <label><input type="checkbox" data-k="pk-boat"><span><b>Boat (Day 1):</b> waterproof phone pouch, dry bag, spare baby outfit + towel, grippy sandals</span></label>
+    <label><input type="checkbox" data-k="pk-boat"><span><b>Boat (Day 2):</b> waterproof phone pouch, dry bag, spare baby outfit + towel, grippy sandals</span></label>
     <label><input type="checkbox" data-k="pk-beach"><span><b>Beach:</b> UV swim cover, microfibre towel, small sand toys</span></label>
   </div>
   <h4 class="grp">Packing — adults / docs / tech</h4>
@@ -371,7 +388,7 @@ a.tel{background:none;border:1px solid #999}
   <div class="chapter-body">
   <div class="chapter-head"><p class="eyebrow">Only if energy · Checks</p><h2>Extras &amp; checks</h2></div>
   <article class="glass glass-darlington" id="extras">
-  <div class="card-head"><h3 class="card-title">Beaches &amp; extras</h3><span class="card-idx">01</span></div>
+  <div class="card-head"><h3 class="card-title">Beaches &amp; <em>extras</em></h3><span class="card-idx">01</span></div>
   <div class="card-meta"><div><span>Count</span><b>8 spots</b></div><div><span>Pace</span><b>Only if energy</b></div><div><span>Swim</span><b>Lifeguards: Lighthouse</b></div></div>
   <hr class="card-rule">
   <ul class="rows" id="beaches">
@@ -386,11 +403,11 @@ a.tel{background:none;border:1px solid #999}
   </ul>
   </article>
   <article class="glass glass-dimgray" id="verify">
-  <div class="card-head"><h3 class="card-title">Before-you-fly checks</h3><span class="card-idx">02</span></div>
-  <div class="card-meta"><div><span>Booked</span><b>Flights + hotel</b></div><div><span>Car</span><b>Not booked</b></div><div><span>Recheck</span><b>Azhimala — Tuesday</b></div></div>
+  <div class="card-head"><h3 class="card-title">Before-you-fly <em>checks</em></h3><span class="card-idx">02</span></div>
+  <div class="card-meta"><div><span>Booked</span><b>Flights + hotel</b></div><div><span>Car</span><b>Mon + Tue booked</b></div><div><span>Recheck</span><b>Azhimala — Tuesday</b></div></div>
   <hr class="card-rule">
   <ul class="rows">
-    <li><b>Booked:</b> <span class="d">IX-1490 out, 6E-6147 back, 3 nights at The Leela.</span></li>
+    <li><b>Booked:</b> <span class="d">IX-1490 out, 6E-6147 back, 3 nights at The Leela, Mon+Tue 8h cab.</span></li>
     <li><b>Azhimala Mon 14 (dodged Tuesday rush!):</b> <span class="d">Guide-listed hours 5:30–11am / 5–8pm — recheck before going.</span></li>
     <li><b>Poovar boats:</b> <span class="d">Timings vary by operator; private boats checked include baby life jackets. Pure-veg floating restaurant is at Golden Sand Beach — the other one is non-veg. No swimming at estuary mouth.</span></li>
     <li><b>Second reservation:</b> <span class="d">One night, “2 adults, 1 child” — confirm it's intended, and same room across all 3 nights.</span></li>
@@ -426,7 +443,7 @@ a.tel{background:none;border:1px solid #999}
 
 <footer><div class="wrap">
   <h4><a href="/trips/">← Trips</a> · Kerala, Slowly — 13–16 Dec 2026</h4>
-  <p style="margin:0"><a href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Google Maps list (22 places)</a> · <a href="kerala-plan.pdf?v=e674643">Download PDF</a> · <a href="#top">Back to top ↑</a></p>
+  <p style="margin:0"><a href="https://maps.app.goo.gl/ZyBkzVFjDLuwet9H8">Google Maps list (22 places)</a> · <a href="kerala-plan.pdf?v=25b2564">Download PDF</a> · <a href="#top">Back to top ↑</a></p>
   <details><summary>Sources &amp; credits</summary>
     <p><a href="https://avancertravel.com/family-tour-transport-kerala">Avancer Travel — child seats</a> · <a href="https://www.padmanabhaswamytemple.com/best-time-to-visit/">Temple guide</a> · <a href="https://padmanabhaswamy.in/dress-code">Dress code</a> · <a href="https://www.drikpanchang.com/vrats/ekadashidates.html">Ekadasi dates</a><br>
     <a href="https://en.wikipedia.org/wiki/Aazhimala_Shiva_Temple">Azhimala</a> · <a href="https://www.poovarboating.com/">Poovar jetty</a> · <a href="https://cruoo.com/blog/poovar-boating-first-timers-guide">Poovar guide</a><br>
