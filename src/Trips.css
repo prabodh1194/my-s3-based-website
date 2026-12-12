@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,700&family=Inter:wght@400;700&display=swap');
+
+/* Retro Poster tokens, scoped to the trips page. */
+.trips-page {
+    --t-paper: #f2e9dc;
+    --t-ink: #16181d;
+    --t-body: #2a211c;
+    --t-label: #8a3a14;
+    --t-hair: rgba(22, 24, 29, 0.3);
+    --t-display: 'Anton', 'Arial Narrow', Impact, sans-serif;
+    --t-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+    --t-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --t-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 44px clamp(16px, 4vw, 44px) 52px;
+    background: var(--t-paper);
+    color: var(--t-ink);
+    font-family: var(--t-sans);
+}
+
+.trips-eyebrow {
+    margin: 0 0 10px;
+    font-family: var(--t-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--t-label);
+}
+
+.trips-h1 {
+    margin: 0 0 28px;
+    font-family: var(--t-display);
+    font-weight: 400;
+    font-size: clamp(38px, 5.2vw, 64px);
+    line-height: 1.02;
+    letter-spacing: 0.005em;
+    color: var(--t-ink);
+}
+
+.trips-h1 em {
+    font-family: var(--t-serif);
+    font-style: italic;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 14px;
+    align-items: stretch;
+}
+
+.trips-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-height: 212px;
+    border: 1px solid var(--t-hair);
+    border-radius: 16px;
+    color: var(--t-ink);
+    text-decoration: none;
+}
+
+.trips-c1 { background: #f3701e; }
+.trips-c2 { background: #e8d8c9; }
+.trips-c3 { background: #87a878; }
+.trips-c4 { background: #b9b4c8; }
+.trips-c5 { background: #fffdf8; }
+.trips-c6 { background: #ff9e6b; }
+.trips-c7 { background: #e8c86a; }
+
+.trips-thumb {
+    height: 138px;
+    border-bottom: 1px solid var(--t-hair);
+    overflow: hidden;
+}
+
+.trips-thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.trips-card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 14px 16px 18px;
+}
+
+.trips-card-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.trips-label,
+.trips-open,
+.trips-badge {
+    font-family: var(--t-mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.trips-label {
+    margin: 0;
+    color: var(--t-ink);
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.trips-open {
+    color: var(--t-ink);
+}
+
+.trips-badge {
+    padding: 2px 8px;
+    border: 1px solid var(--t-ink);
+    border-radius: 999px;
+    color: var(--t-ink);
+}
+
+.trips-title {
+    margin: 0 0 6px;
+    font-family: var(--t-sans);
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    color: var(--t-ink);
+}
+
+.trips-blurb {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.45;
+    color: var(--t-body);
+}
+
+.trips-index {
+    position: absolute;
+    right: 12px;
+    bottom: -12px;
+    font-family: var(--t-display);
+    font-size: clamp(76px, 8vw, 104px);
+    line-height: 0.72;
+    letter-spacing: -0.02em;
+    color: var(--t-ink);
+    opacity: 0.13;
+    pointer-events: none;
+    user-select: none;
+}
+
+.trips-card-live:hover .trips-title {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.trips-card-live:focus-visible {
+    outline: 2px solid var(--t-ink);
+    outline-offset: 3px;
+}
+
+@media (min-width: 700px) {
+    .trips-card-live {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 620px) {
+    .trips-page {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .trips-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -7,35 +7,20 @@ terraform -chdir=deployment/terraform apply
 #### How to deploy
 ```bash
 npm run build
-aws s3 sync build s3://pbd-website
+firebase deploy --only hosting --project gen-lang-client-0006564151
 ```
+
+Hosting is moving S3 → GCP/Firebase (Dec 2026): config in `firebase.json`,
+runbook in `TRIPS_PLAN.md`. Note `gsutil` is broken on this machine
+(Python 3.15) — use `gcloud storage` for the GCS path. The AWS terraform
+under `deployment/` is kept as the legacy record only.
+
+Trips live at `/trips/` (React route, data in `src/Trips.js`) with static
+subpages under `public/trips/<slug>/` — Kerala 2026 is the first.
 
 ## Pre-commit Hooks
 
-This project uses pre-commit hooks to ensure code quality and consistency. The hooks automatically:
-- Remove trailing whitespace
-- Fix end-of-file newlines
-- Normalize line endings
-- Check for merge conflicts
-
-To set up pre-commit hooks:
-
-1. Install pre-commit (if not already installed):
-   ```bash
-   pip install pre-commit
-   ```
-
-   Or if you're using Homebrew on macOS:
-   ```bash
-   brew install pre-commit
-   ```
-
-2. Install the git hooks:
-   ```bash
-   pre-commit install
-   ```
-
-The hooks will automatically run on every commit to ensure code consistency.
+`pre-commit install` once (trailing-whitespace/EOF fixes run on every commit).
 
 ## AWS Resources
 

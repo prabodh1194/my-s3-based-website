@@ -8,6 +8,7 @@ import {BlogElement} from "./BlogElement";
 import ColorPalette from "./ColorPalette";
 import StockAnalysisList from "./StockAnalysisList";
 import StockAnalysisPage from "./StockAnalysisPage";
+import Trips from "./Trips";
 
 
 const App = () => {
@@ -44,6 +45,7 @@ const App = () => {
                     <Route exact path="/se" element={<StockAnalysisList/>}/>
                     <Route exact path="/se/:date" element={<StockAnalysisPage/>}/>
                     <Route exact path="/colors" element={<ColorPalette/>}/>
+                    <Route exact path="/trips" element={<Trips/>}/>
                     <Route exact path="/resume"
                            element={() => window.location = 'https://drive.google.com/open?id=1dwvo4DMUiaBLmgXu1QsH5ipHtCaogrSU'}/>
                     {blogRoutes}

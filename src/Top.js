@@ -16,6 +16,7 @@ class Top extends Component {
                         </Link>
                         <ul className="nav-links">
                             <li><Link to="/blog"><span>blog</span></Link></li>
+                            <li><Link to="/trips"><span>trips</span></Link></li>
                             <li><Link to="/@me"><span>@me</span></Link></li>
                         </ul>
                     </div>
