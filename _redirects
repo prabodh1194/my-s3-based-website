@@ -1,0 +1,9 @@
+/trips/kerala-2026    /trips/kerala-2026/   301
+/@me                  /index.html           200
+/blog                 /index.html           200
+/blog/*               /index.html           200
+/se                   /index.html           200
+/se/*                 /index.html           200
+/colors               /index.html           200
+/trips                /index.html           200
+/trips/               /index.html           200
